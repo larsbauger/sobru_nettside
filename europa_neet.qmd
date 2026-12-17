@@ -2,11 +2,9 @@
 title: "NEET i Europa"
 ---
 
-Unge som verken er i utdanning, arbeid eller opplæring (NEET) er et begrep som brukes på tvers av landegrenser for å beskrive og måle utenforskap blant unge. Mange europeiske land følger utviklingen tett, og internasjonal sammenligning gir verdifull kontekst for å forstå hvor Norge står.
+NEET er unge som verken er i arbeid, utdanning eller opplæring. Her sammenligner vi Norge med noen andre europeiske land.
 
-For slike sammenligninger benyttes gjerne Eurostat, som samler harmoniserte tall fra alle EU- og EØS-land basert på Arbeidskraftundersøkelsen (AKU), som er en månedlig spørreundersøkelse som publiseres som kvartalsvise gjennomsnitt. Det er verdt å merke seg at AKU-baserte tall avviker noe fra SSBs registerbaserte NEET-tall, som dekker hele befolkningen. SOBRU-prosjektets egne analyser benytter registerdata og er ikke direkte sammenlignbare med tallene vist her. Til tross for dette er Eurostat-tallene godt egnet for å belyse trender og forskjeller mellom land over tid.
-
-Figurene under viser hvordan NEET-andelen har utviklet seg i Norge og utvalgte europeiske land siden 2005. Tallene reflekterer store hendelser som finanskrisen i 2008–2009 og koronapandemien i 2020–2021, men avdekker også dype strukturelle forskjeller mellom land.
+Tallene kommer fra Eurostat og bygger på arbeidskraftundersøkelsen, som er en spørreundersøkelse. Resten av nettsiden bruker registertall fra SSB, som omfatter alle bosatte. Derfor er ikke nivåene direkte sammenlignbare, men Eurostat-tallene egner seg til å sammenligne land og følge utviklingen.
 
 ```{r}
 #| echo: false
@@ -15,6 +13,7 @@ Figurene under viser hvordan NEET-andelen har utviklet seg i Norge og utvalgte e
 
 library(tidyverse)
 library(eurostat)
+source(here::here("farger.R"))
 library(ggiraph)
 library(gt)
 
@@ -32,7 +31,7 @@ landnavn <- c(
 
 farger <- c(
   "EU27"      = "#aaaaaa",
-  "Norge"     = "#c0392b",
+  "Norge"     = "#CC0000",
   "Sverige"   = "#f0a500",
   "Danmark"   = "#2471a3",
   "Finland"   = "#1a7a4a",
@@ -55,36 +54,17 @@ neet_år <- get_eurostat(
   select(år, land, neet = values) |>
   drop_na(neet) |>
   mutate(
-    tooltip        = paste0(land, " ", år, ": ", round(neet, 1), " %"),
+    tooltip        = paste0("<b>", land, "</b> (", år, ")<br>", prosent(neet), " utenfor (NEET)"),
     linje_tykkelse = if_else(land == "Norge", 1.4, 0.8),
     alfa           = if_else(land %in% c("Norge", "EU27"), 1, 0.7)
   )
 
 siste_år <- max(neet_år$år)
-
-# ── Kvartalsvise data (lfsi_neet_q) ─────────────────────────────────────────
-neet_kv <- get_eurostat(
-  "lfsi_neet_q",
-  filters = list(age = "Y15-29", sex = "T", unit = "PC_POP",
-                 s_adj = "SA", geo = geo_koder)
-) |>
-  distinct(geo, time, .keep_all = TRUE) |>
-  mutate(land = landnavn[geo]) |>
-  drop_na(land, values) |>
-  select(tid = time, land, neet = values) |>
-  mutate(
-    kvartal        = paste0("K", lubridate::quarter(tid)),
-    tooltip        = paste0(land, " ", lubridate::year(tid), "-", kvartal, ": ", round(neet, 1), " %"),
-    linje_tykkelse = if_else(land == "Norge", 1.2, 0.6),
-    alfa           = if_else(land %in% c("Norge", "EU27"), 1, 0.55)
-  )
-
-siste_kv <- max(neet_kv$tid)
 ```
 
-## Langsiktig utvikling 
+## Langsiktig utvikling
 
-Norge ligger konsistent blant landene med lavest NEET-andel i Europa. De nordiske landene ligger samlet godt under EU-snittet, mens Italia har opplevd vedvarende og svært høye andeler — over 20 prosent gjennom store deler av 2010-tallet.
+Norge har ligget under EU-snittet i hele perioden. I 2025 var andelen 7,0 % i Norge og 11,0 % i EU. Nederland lå lavest av landene i figuren, med 5,3 %. Italia lå over 20 % gjennom hele 2010-tallet, men var nede i 13,3 % i 2025. Finland har nærmet seg EU-snittet og lå så vidt over i 2025.
 
 ```{r}
 #| echo: false
@@ -111,10 +91,10 @@ p1 <- neet_år |>
   scale_alpha_identity() +
   scale_x_continuous(breaks = seq(2005, siste_år, by = 2),
                      expand = expansion(mult = c(0.02, 0.04))) +
-  scale_y_continuous(limits = c(0, 30), labels = scales::label_percent(scale = 1)) +
+  scale_y_continuous(limits = c(0, 30), labels = scales::label_percent(scale = 1, suffix = " %")) +
   labs(
     title    = paste0("NEET-andel blant unge (15–29 år), 2005–", siste_år),
-    subtitle = "Årlige tall — Norge ligger konsistent under EU-snittet",
+    subtitle = "Årlige tall. Norge ligger under EU-snittet i hele perioden",
     x = NULL, y = "Andel NEET (%)", caption = "Kilde: Eurostat (edat_lfse_20)"
   ) +
   theme_minimal(base_size = 12) +
@@ -152,7 +132,7 @@ neet_år |>
   select(land, neet) |>
   gt() |>
   cols_label(land = "Land", neet = md(paste0("NEET-andel ", siste_år, " (%)"))) |>
-  fmt_number(columns = neet, decimals = 1) |>
+  fmt_number(columns = neet, decimals = 1, dec_mark = ",") |>
   tab_style(
     style     = list(cell_fill(color = "#fde8e8"), cell_text(weight = "bold")),
     locations = cells_body(rows = land == "Norge")
@@ -165,14 +145,12 @@ neet_år |>
   tab_options(table.width = pct(60))
 ```
 
-## Hva forklarer de store forskjellene?
+## Hva skjedde under krisene?
 
-Variasjonen i NEET-rater på tvers av Europa henger sammen med flere strukturelle faktorer. Land med sterke velferdsstater, aktive arbeidsmarkedstiltak og gode utdanningssystemer, slik som de nordiske landene og Nederland har gjennomgående lave andeler. Italia og Spania har historisk slitt med høy ungdomsledighet og svake institusjonelle sikkerhetsnettverk for unge som faller utenfor.
-
-Finanskrisen i 2008–2009 rammet alle land, men effekten var særlig langvarig i Sør-Europa. Norge opplevde en begrenset økning og hentet seg raskt inn igjen, mye på grunn av oljefondet og aktiv sysselsettingspolitikk. Koronapandemien i 2020 ga et nytt, kortvarig hopp i de fleste land.
+Etter finanskrisen økte andelen mest i Spania, fra 12,8 % i 2007 til 22,5 % i 2013. I Norge gikk den fra 5,2 % i 2008 til 6,7 % i 2010, og den har holdt seg mellom 6 og 7,5 % siden. Under koronapandemien steg andelen i de fleste landene i figuren, men i EU samlet var den under 2019-nivået igjen i 2022.
 
 ------------------------------------------------------------------------
 
-::: callout-note
-Tallene hentes automatisk fra Eurostat og oppdateres hver gang siden bygges. Årstall fra `edat_lfse_20`, kvartalstall fra `lfsi_neet_q` (sesongjustert).
+::: {.callout-note title="Om tallene"}
+Tallene hentes automatisk fra Eurostat og oppdateres hver gang siden bygges. Tabell: `edat_lfse_20`.
 :::

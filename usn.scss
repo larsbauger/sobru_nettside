@@ -1,0 +1,66 @@
+/*-- scss:defaults --*/
+// USN-tema for SOBRU-nettsiden. Vanlige sider får det fra _quarto.yml.
+// Dashbordsider må ha «theme: [cosmo, usn.scss]» under «dashboard:» øverst i fila.
+// Farger og skrift følger USNs grafiske profil (https://brandpad.io/usn/).
+// Clearface og Maison Neue krever lisens, så de fleste ser reservefontene fra profilen.
+// Farger i figurene ligger i farger.R, ikke her.
+
+$usn-lilla: #7800F0;
+$usn-indigo: #2F0B63;
+$usn-lys-lilla: #CDB9FC;
+$usn-lys-indigo: #DAD9FF;
+$usn-lys-beige: #FFF5EE;
+
+$primary: $usn-lilla;
+$info: $usn-indigo;
+$link-color: $usn-lilla;
+$body-bg: #FFFFFF;
+$body-color: #1E1433;
+
+$font-family-sans-serif: "Maison Neue", Arial, Helvetica, sans-serif;
+$headings-font-family: Clearface, "Times New Roman", Times, serif;
+$headings-font-weight: 400;
+$headings-color: $usn-indigo;
+
+// Hvit menylinje, så den lilla logoen står på hvitt
+$navbar-bg: #FFFFFF;
+$navbar-fg: $usn-indigo;
+$navbar-hl: $usn-lilla;
+
+// Sidemeny og toppfelt på kort i dashbordene
+$bslib-sidebar-bg: $usn-lys-beige;
+$card-cap-bg: $usn-lys-indigo;
+$form-range-track-bg: $usn-lys-lilla;
+
+/*-- scss:rules --*/
+
+// Overskriftsskriften skal bare brukes i vanlig vekt, aldri fet
+h1, h2, h3, h4, h5, h6, .title { font-weight: 400 !important; }
+
+// Menylinja øverst
+#quarto-header > .navbar { border-bottom: 3px solid $usn-lilla; }
+.navbar .navbar-logo { max-height: 40px; height: 40px; }
+.navbar-nav .nav-link.active { font-weight: 700; }
+.navbar-brand-logo { flex-shrink: 0; }
+@media (max-width: 600px) { .navbar-brand:not(.navbar-brand-logo) { display: none; } }
+
+// Infobanneret under menylinja
+#quarto-announcement.alert-primary {
+  background: $usn-lys-indigo; color: $usn-indigo; border-color: $usn-lys-indigo;
+}
+
+// Dashbordsidene: tittellinje og sidemeny
+#quarto-dashboard-header .navbar { background: $usn-indigo; }
+#quarto-dashboard-header .navbar .navbar-title,
+#quarto-dashboard-header .navbar .navbar-title-text,
+#quarto-dashboard-header .navbar .navbar-author { color: #FFFFFF; }
+.bslib-sidebar-layout > .sidebar { background-color: $usn-lys-beige !important; color: $body-color; }
+.card { border-radius: 4px; }
+
+// Tallbokser: hvit tekst på mørke farger. Vestfold og Telemark er lysere og beholder mørk tekst.
+.valuebox[style*="#CC0000"], .valuebox[style*="#0072B2"], .valuebox[style*="#7800F0"] { color: #FFFFFF; }
+
+// Tydelig markering for dem som bruker tastatur
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible {
+  outline: 3px solid $usn-lilla; outline-offset: 2px;
+}

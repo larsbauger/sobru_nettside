@@ -2,9 +2,67 @@
 title: "Ressurser"
 ---
 
+## Vitenskapelige artikler
+
+Forskere og ungdomspanelet i SOBRU har så langt publisert tre fagfellevurderte artikler. Alle er på engelsk og kan leses gratis.
+
+### Ensomhet blant unge i og utenfor arbeid og utdanning
+
+*Publisert 13. juni 2026*
+
+Artikkelen bygger på svar fra 3 933 unge mellom 18 og 29 år i en regional folkehelseundersøkelse fra 2021. Ensomheten var høyest midt i tjueårene. Unge som sto utenfor arbeid og utdanning (NEET), var mer ensomme enn andre. Unge med god sosial støtte, sterk tilhørighet til stedet de bor, god helse og en opplevelse av å bety noe for andre var mindre ensomme.
+
+Bauger, L. og Hagen, S. (2026). Social belonging, mattering and NEET status: understanding loneliness in emerging adulthood in Norway. *International Journal of Adolescence and Youth*, *31*(1), 2682444. <https://doi.org/10.1080/02673843.2026.2682444>
+
+Videoen (2:06) oppsummerer artikkelen:
+
+```{=html}
+<iframe src="https://usn.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=f99b3c1e-ad0b-4524-9973-b4f701708444&autoplay=false&offerviewer=true&showtitle=false&showbrand=false&interactivity=none" title="Video: Å høre til" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen allow="autoplay; fullscreen"></iframe>
+```
+
+### Ungdomspanelet som medforskere
+
+*Publisert 10. juni 2026*
+
+Hvordan er det å være ung medforsker? Artikkelen er skrevet av forskere og medlemmer av ungdomspanelet i SOBRU sammen. De beskriver hva som skal til for at unge blir verdsatt og får bidra: trygge rammer, god tilrettelegging, betaling for arbeidet og innflytelse på forskningen.
+
+Sommer, M., Wilhelmsen, T., Beaudoin, E. S., Halvorsen, M. L., Pedersen, S. K., Uppstrøm, S. E. og Krane, V. (2026). Feeling valued and adding value: mattering as a lens for meaningful youth involvement in collaborative research. *International Journal of Adolescence and Youth*, *31*(1), 2686863. <https://doi.org/10.1080/02673843.2026.2686863>
+
+### Frivillige organisasjoner og inkludering av unge
+
+*Publisert 7. mai 2026*
+
+Forskerne har analysert 19 intervjuer med unge i fem frivillige organisasjoner som tilbyr mentor, arbeidserfaring, kultur eller idrett. De unge måtte først føle seg trygge og sett. Da kunne de ta oppgaver som betød noe for andre, og etter hvert se nye muligheter i utdanning, arbeid og lokalsamfunn.
+
+Røsvik, K., Strimas, C. E., Langseth, T., Sælør, K. T., Sætre, H. S. og Vassend, E. L. F. (2026). Mattering and social practice: youth inclusion through nonprofit organisations. *International Journal of Adolescence and Youth*, *31*(1), 2670398. <https://doi.org/10.1080/02673843.2026.2670398>
+
+## I media
+
+### Ingen spurte hvordan Marie (27) hadde det. Nå hjelper hun forskere med å forstå utenforskap
+
+*Forskning.no, 12. oktober 2026*
+
+Marie Lien Halvorsen sitter i ungdomspanelet i SOBRU. Her forteller hun om å stå utenfor i oppveksten, og om hvorfor hun nå er medforsker. Saken er skrevet av Universitetet i Sørøst-Norge. [Les saken på forskning.no](https://www.forskning.no/partner-sosiale-relasjoner-ungdom/ingen-spurte-hvordan-marie-27-hadde-det-na-hjelper-hun-forskere-med-a-forsta-utenforskap/2716009)
+
+### Jo lenger utenforskapet varer, desto vanskeligere blir veien tilbake
+
+*Psykologisk.no, 26. august 2026 (krever abonnement)*
+
+Prosjektleder Vibeke Krane forteller om hvem som har høyere risiko for å havne utenfor, og hva sosiale virksomheter og frivillige organisasjoner trenger for å lykkes med inkludering. [Les saken på Psykologisk.no](https://www.psykologisk.no/nyheter/jo-lenger-utenforskapet-varer-desto-vanskeligere-blir-veien-tilbake/163068)
+
 ## Podkast
 
-Tre episoder av [**Sosialpodden**](https://www.usn.no/podkast/podkaster/sosialpodden) ved Universitetet i Sørøst-Norge er relevante for SOBRU-prosjektets temaer.
+Fire episoder av [**Sosialpodden**](https://www.usn.no/podkast/podkaster/sosialpodden) ved Universitetet i Sørøst-Norge er relevante for SOBRU-prosjektets temaer.
+
+### Drømme-Nav: Hva skal til for at flere unge kommer i jobb?
+
+*25. november 2026*
+
+Hva trenger unge fra Nav, skolen og arbeidsgiverne for å komme i jobb, og hvem følger dem opp når de har fått den? Marie og Erwan fra ungdomspanelet i SOBRU er blant gjestene.
+
+```{=html}
+<iframe width="100%" height="180" frameborder="no" scrolling="no" seamless src="https://share.transistor.fm/e/f5508961"></iframe>
+```
 
 ### Hvor kan man finne tilhørighet når man opplever utenforskap?
 

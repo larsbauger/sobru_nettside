@@ -1,258 +1,65 @@
 ---
 format: 
   dashboard:
-    theme: yeti
+    theme: [cosmo, usn.scss]
 ---
 
-```{r, loading packages}
-#| message: false
+```{r}
+#| label: data
 #| include: false
+# Tallene hentes fra SSB med data/hent_ssb_tall.R, som kjøres én gang i året.
 library(tidyverse)
-library(hrbrthemes)
-library(viridis)
-Sys.setlocale(locale = 'no_NB.utf8')
+source(here::here("farger.R"))
+
+neet_fylker <- read_csv(here::here("data/neet_fylker.csv")) |>
+  filter(alder == "15-29 år") |>
+  mutate(fylke = factor(fylke, levels = names(sobru_regioner)))
+siste_aar <- max(neet_fylker$aar)
+
+# Én funksjon lager alle tre figurene, så de alltid ser like ut
+lag_figur <- function(valgt_kjonn, hvem) {
+  figur <- neet_fylker |>
+    filter(kjonn == valgt_kjonn) |>
+    ggplot(aes(x = aar, y = neet_andel, group = fylke, color = fylke,
+               text = paste0("<b>", fylke, "</b> (", aar, ")<br>",
+                             prosent(neet_andel), " utenfor (NEET)"))) +
+    geom_line(linewidth = 1.2) +
+    geom_point(size = 1.8) +
+    scale_color_manual(values = sobru_regioner) +
+    scale_x_continuous(breaks = unique(neet_fylker$aar)) +
+    scale_y_continuous(limits = c(0, 20), breaks = seq(0, 20, by = 5),
+                       labels = \(x) prosent(x, 0), expand = c(0, 0)) +
+    labs(title = paste0("Andel ", hvem, " 15–29 år som er utenfor (NEET), ",
+                        min(neet_fylker$aar), "–", siste_aar),
+         x = paste0("Kilde: SSB, tabell 13556. Tallene for ", siste_aar, " er foreløpige."),
+         y = NULL, color = NULL) +
+    theme_classic(base_size = 12) +
+    theme(axis.text = element_text(size = 12),
+          axis.text.x = element_text(angle = 45, hjust = 1),
+          axis.title.x = element_text(size = 11, color = "#555555"),
+          legend.text = element_text(size = 12),
+          panel.grid.major.y = element_line(color = "#E5E5E5", linewidth = 0.3))
+
+  interaktiv(figur)
+}
 ```
 
 ## Column {.tabset}
 
-```{r, laste data}
-# få data inn
-# Loading libraries
-library(tidyverse)
-
-# loading data
-df_desc <- read_rds(here::here("data/kjonn_neet"))
-
-#klargjøre dta for linjediagram
-library(dplyr)
-library(ggplot2)
-library(plotly)
-library(scales)   # for label_number
-
-# Velg målgruppa
-base <- df_desc %>%
-  filter(
-    alder == "15-29 år",
-    kjonn == "Begge kjønn"
-  )
-
-# --- (A) Fylkes-serier: Buskerud, Vestfold, Telemark ---
-fylker <- c("Buskerud", "Vestfold", "Telemark")
-
-ts_fylke <- base %>%
-  filter(fylkesnavn %in% fylker) %>%
-  group_by(tid, fylkesnavn) %>%
-  summarise(
-    # to likeverdige måter—velg én:
-
-    # 1) Bruk hvis du har neet_andel i prosent allerede:
-    neet_pct = weighted.mean(neet_andel, w = tot, na.rm = TRUE),
-
-    # 2) Alternativ: regn fra NEET og tot (sikkert riktig uansett):
-    # neet_pct = 100 * sum(NEET, na.rm = TRUE) / sum(tot, na.rm = TRUE),
-
-    .groups = "drop"
-  )
-
-ts_norge <- base %>%
-  filter(fylkesnavn == "Norge") %>%
-  group_by(tid) %>%
-  summarise(neet_pct = weighted.mean(neet_andel, w = tot, na.rm = TRUE),
-            .groups = "drop") %>%
-  mutate(fylkesnavn = "Norge")
-
-
-#guttesett
-# Velg målgruppa
-gutter <- df_desc %>%
-  filter(
-    alder == "15-29 år",
-    kjonn == "Menn"
-  )
-
-# --- (A) Fylkes-serier: Buskerud, Vestfold, Telemark ---
-fylker <- c("Buskerud", "Vestfold", "Telemark")
-
-gutter_fylke <- gutter %>%
-  filter(fylkesnavn %in% fylker) %>%
-  group_by(tid, fylkesnavn) %>%
-  summarise(
-    # to likeverdige måter—velg én:
-
-    # 1) Bruk hvis du har neet_andel i prosent allerede:
-    neet_pct = weighted.mean(neet_andel, w = tot, na.rm = TRUE),
-
-    # 2) Alternativ: regn fra NEET og tot (sikkert riktig uansett):
-    # neet_pct = 100 * sum(NEET, na.rm = TRUE) / sum(tot, na.rm = TRUE),
-
-    .groups = "drop"
-  )
-
-gutter_norge <- gutter %>%
-  filter(fylkesnavn == "Norge") %>%
-  group_by(tid) %>%
-  summarise(neet_pct = weighted.mean(neet_andel, w = tot, na.rm = TRUE),
-            .groups = "drop") %>%
-  mutate(fylkesnavn = "Norge")
-
-#jentesett
-# Velg målgruppa
-jenter <- df_desc %>%
-  filter(
-    alder == "15-29 år",
-    kjonn == "Kvinner"
-  )
-
-
-jenter_fylke <- jenter %>%
-  filter(fylkesnavn %in% fylker) %>%
-  group_by(tid, fylkesnavn) %>%
-  summarise(
-    # to likeverdige måter—velg én:
-
-    # 1) Bruk hvis du har neet_andel i prosent allerede:
-    neet_pct = weighted.mean(neet_andel, w = tot, na.rm = TRUE),
-
-    # 2) Alternativ: regn fra NEET og tot (sikkert riktig uansett):
-    # neet_pct = 100 * sum(NEET, na.rm = TRUE) / sum(tot, na.rm = TRUE),
-
-    .groups = "drop"
-  )
-
-jenter_norge <- jenter %>%
-  filter(fylkesnavn == "Norge") %>%
-  group_by(tid) %>%
-  summarise(neet_pct = weighted.mean(neet_andel, w = tot, na.rm = TRUE),
-            .groups = "drop") %>%
-  mutate(fylkesnavn = "Norge")
-
-```
-
-```{r}
-df_plot <- bind_rows(ts_fylke, ts_norge) %>%
-  mutate(fylkesnavn = factor(fylkesnavn, levels = c("Buskerud", "Vestfold", "Telemark", "Norge")))
-cols <- c(
-  "Buskerud" = "#0072B2",
-  "Vestfold" = "#009E73",
-  "Telemark" = "#E69F00",  
-  "Norge"    = "darkred"   
-)
-scale_region_colors <- function(name = "Region") {
-  scale_color_manual(values = cols, name = name)
-}
-
-p3 <- df_plot %>%
-  ggplot(aes(x = tid, y = neet_pct, group = fylkesnavn, color = fylkesnavn)) +
-  geom_line(size = 1.2) +
-  geom_point(size = 1.8) +
-  scale_color_viridis_d(end = 0.9, option = "D") +
-  labs(
-    title = "Prosentandel 15–29 år som er NEET (2013–2023)",
-    x = "År", y = "Andel NEET",
-    colour = "Region"
-  ) +
-  scale_y_continuous(labels = label_number(suffix = " %", accuracy = 0.1),
-                     breaks = seq(5, 15, by = 1)) +
-  coord_cartesian(ylim = c(7.5, 15))+
-  theme_classic(base_size = 12) +
-  theme(
-    axis.text.x  = element_text(size = 12,
-                                angle = 45, 
-                                hjust = 1),
-    axis.text.y  = element_text(size = 12),
-    legend.text  = element_text(size = 11),
-    legend.title = element_text(size = 12)
-    )+  
-  scale_region_colors()
-
-
-```
-
 ### Alle
 
-```{r, linje}
-# Interaktivt
-plotly::ggplotly(
-  p3,
-  tooltip = c("tid", "neet_pct")
-)
-```
-
 ```{r}
-df_gutter <- bind_rows(gutter_fylke, gutter_norge) %>%
-  mutate(fylkesnavn = factor(fylkesnavn, levels = c("Buskerud", "Vestfold", "Telemark", "Norge")))
-
-p_gutter <- df_gutter %>%
-  ggplot(aes(x = tid, y = neet_pct, group = fylkesnavn, color = fylkesnavn)) +
-  geom_line(size = 1.2) +
-  geom_point(size = 1.8) +
-  scale_color_viridis_d(end = 0.9, option = "D") +
-  labs(
-    title = "Prosentandel 15–29 år gutter som er NEET (2013–2023)",
-    x = "År", y = "Andel NEET",
-    colour = "Region"
-  ) +
-  scale_y_continuous(labels = label_number(suffix = " %", accuracy = 0.1),
-                     breaks = seq(5, 15, by = 1)) +
-  coord_cartesian(ylim = c(7.5, 15))+
-  theme_classic(base_size = 12) +
-  theme(
-    axis.text.x  = element_text(size = 12,
-                                angle = 45, 
-                                hjust = 1),
-    axis.text.y  = element_text(size = 12),
-    legend.text  = element_text(size = 11),
-    legend.title = element_text(size = 12)
-    )+  
-  scale_region_colors()
-
+lag_figur("Begge kjønn", "unge")
 ```
 
 ### Gutter
 
 ```{r}
-plotly::ggplotly(
-  p_gutter,
-  tooltip = c("tid", "neet_pct")
-)
-```
-
-```{r}
-df_jenter <- bind_rows(jenter_fylke, jenter_norge) |> 
-  mutate(fylkesnavn = factor(fylkesnavn, levels = c("Buskerud", "Vestfold", "Telemark", "Norge")))
-
-p_jenter <- df_jenter |> 
-  ggplot(aes(x = tid, y = neet_pct, group = fylkesnavn, color = fylkesnavn)) +
-  geom_line(size = 1.2) +
-  geom_point(size = 1.8) +
-  scale_color_viridis_d(end = 0.9, option = "D") +
-  labs(
-    title = "Prosentandel 15–29 år Jenter som er NEET (2013–2023)",
-    x = "År", y = "Andel NEET",
-    colour = "Region"
-  ) +
-  scale_y_continuous(labels = label_number(suffix = " %", accuracy = 0.1),
-                     breaks = seq(5, 15, by = 1)) +
-  coord_cartesian(ylim = c(7.5, 15))+
-  theme_classic(base_size = 12) +
-  theme(
-    axis.text.x  = element_text(size = 12,
-                                angle = 45, 
-                                hjust = 1),
-    axis.text.y  = element_text(size = 12),
-    legend.text  = element_text(size = 11),
-    legend.title = element_text(size = 12)
-    )+  
-  scale_region_colors()
-
-
+lag_figur("Menn", "gutter")
 ```
 
 ### Jenter
 
 ```{r}
-plotly::ggplotly(
-  p_jenter,
-  tooltip = c("tid", "neet_pct")
-)
+lag_figur("Kvinner", "jenter")
 ```

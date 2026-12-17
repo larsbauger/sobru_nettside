@@ -1,0 +1,865 @@
+fylke,aar,kjonn,alder,bosatte,neet,neet_andel
+Buskerud,2008,Begge kjønn,15-29 år,41683,4100,9.8
+Buskerud,2009,Begge kjønn,15-29 år,42419,4593,10.8
+Buskerud,2010,Begge kjønn,15-29 år,43204,5000,11.6
+Buskerud,2011,Begge kjønn,15-29 år,44093,5132,11.6
+Buskerud,2012,Begge kjønn,15-29 år,45054,5248,11.6
+Buskerud,2013,Begge kjønn,15-29 år,45309,5415,12
+Buskerud,2014,Begge kjønn,15-29 år,45771,5476,12
+Buskerud,2015,Begge kjønn,15-29 år,46032,5880,12.8
+Buskerud,2016,Begge kjønn,15-29 år,46220,5501,11.9
+Buskerud,2017,Begge kjønn,15-29 år,45923,5207,11.3
+Buskerud,2018,Begge kjønn,15-29 år,45655,5070,11.1
+Buskerud,2019,Begge kjønn,15-29 år,45457,4837,10.6
+Buskerud,2020,Begge kjønn,15-29 år,45189,5109,11.3
+Buskerud,2021,Begge kjønn,15-29 år,45156,4430,9.8
+Buskerud,2022,Begge kjønn,15-29 år,45870,4598,10
+Buskerud,2023,Begge kjønn,15-29 år,46325,4952,10.7
+Buskerud,2024,Begge kjønn,15-29 år,46527,4912,10.6
+Buskerud,2025,Begge kjønn,15-29 år,46905,5299,11.3
+Buskerud,2008,Begge kjønn,15-19 år,15131,780,5.2
+Buskerud,2009,Begge kjønn,15-19 år,15168,825,5.4
+Buskerud,2010,Begge kjønn,15-19 år,15135,876,5.8
+Buskerud,2011,Begge kjønn,15-19 år,14972,848,5.7
+Buskerud,2012,Begge kjønn,15-19 år,15286,827,5.4
+Buskerud,2013,Begge kjønn,15-19 år,15294,818,5.3
+Buskerud,2014,Begge kjønn,15-19 år,15332,870,5.7
+Buskerud,2015,Begge kjønn,15-19 år,15384,840,5.5
+Buskerud,2016,Begge kjønn,15-19 år,15538,876,5.6
+Buskerud,2017,Begge kjønn,15-19 år,15273,827,5.4
+Buskerud,2018,Begge kjønn,15-19 år,15313,795,5.2
+Buskerud,2019,Begge kjønn,15-19 år,15344,704,4.6
+Buskerud,2020,Begge kjønn,15-19 år,15437,720,4.7
+Buskerud,2021,Begge kjønn,15-19 år,15606,672,4.3
+Buskerud,2022,Begge kjønn,15-19 år,16215,829,5.1
+Buskerud,2023,Begge kjønn,15-19 år,16579,922,5.6
+Buskerud,2024,Begge kjønn,15-19 år,16693,953,5.7
+Buskerud,2025,Begge kjønn,15-19 år,16789,969,5.8
+Buskerud,2008,Begge kjønn,20-24 år,13410,1546,11.5
+Buskerud,2009,Begge kjønn,20-24 år,13923,1707,12.3
+Buskerud,2010,Begge kjønn,20-24 år,14417,1907,13.2
+Buskerud,2011,Begge kjønn,20-24 år,14978,2031,13.6
+Buskerud,2012,Begge kjønn,20-24 år,15171,2033,13.4
+Buskerud,2013,Begge kjønn,20-24 år,15105,2103,13.9
+Buskerud,2014,Begge kjønn,20-24 år,15050,2062,13.7
+Buskerud,2015,Begge kjønn,20-24 år,14934,2231,14.9
+Buskerud,2016,Begge kjønn,20-24 år,14756,2057,13.9
+Buskerud,2017,Begge kjønn,20-24 år,14723,1849,12.6
+Buskerud,2018,Begge kjønn,20-24 år,14585,1849,12.7
+Buskerud,2019,Begge kjønn,20-24 år,14524,1777,12.2
+Buskerud,2020,Begge kjønn,20-24 år,14434,1861,12.9
+Buskerud,2021,Begge kjønn,20-24 år,14358,1528,10.6
+Buskerud,2022,Begge kjønn,20-24 år,14327,1528,10.7
+Buskerud,2023,Begge kjønn,20-24 år,14548,1768,12.2
+Buskerud,2024,Begge kjønn,20-24 år,14735,1679,11.4
+Buskerud,2025,Begge kjønn,20-24 år,15092,1962,13
+Buskerud,2008,Begge kjønn,25-29 år,13142,1774,13.5
+Buskerud,2009,Begge kjønn,25-29 år,13328,2061,15.5
+Buskerud,2010,Begge kjønn,25-29 år,13652,2217,16.2
+Buskerud,2011,Begge kjønn,25-29 år,14143,2253,15.9
+Buskerud,2012,Begge kjønn,25-29 år,14597,2388,16.4
+Buskerud,2013,Begge kjønn,25-29 år,14910,2494,16.7
+Buskerud,2014,Begge kjønn,25-29 år,15389,2544,16.5
+Buskerud,2015,Begge kjønn,25-29 år,15714,2809,17.9
+Buskerud,2016,Begge kjønn,25-29 år,15926,2568,16.1
+Buskerud,2017,Begge kjønn,25-29 år,15927,2531,15.9
+Buskerud,2018,Begge kjønn,25-29 år,15757,2426,15.4
+Buskerud,2019,Begge kjønn,25-29 år,15589,2356,15.1
+Buskerud,2020,Begge kjønn,25-29 år,15318,2528,16.5
+Buskerud,2021,Begge kjønn,25-29 år,15192,2230,14.7
+Buskerud,2022,Begge kjønn,25-29 år,15328,2241,14.6
+Buskerud,2023,Begge kjønn,25-29 år,15198,2262,14.9
+Buskerud,2024,Begge kjønn,25-29 år,15099,2280,15.1
+Buskerud,2025,Begge kjønn,25-29 år,15024,2368,15.8
+Buskerud,2008,Kvinner,15-29 år,20350,2224,10.9
+Buskerud,2009,Kvinner,15-29 år,20811,2374,11.4
+Buskerud,2010,Kvinner,15-29 år,21205,2630,12.4
+Buskerud,2011,Kvinner,15-29 år,21463,2714,12.6
+Buskerud,2012,Kvinner,15-29 år,21864,2745,12.6
+Buskerud,2013,Kvinner,15-29 år,21954,2861,13
+Buskerud,2014,Kvinner,15-29 år,22214,2889,13
+Buskerud,2015,Kvinner,15-29 år,22209,2977,13.4
+Buskerud,2016,Kvinner,15-29 år,22198,2790,12.6
+Buskerud,2017,Kvinner,15-29 år,22045,2642,12
+Buskerud,2018,Kvinner,15-29 år,21880,2596,11.9
+Buskerud,2019,Kvinner,15-29 år,21754,2461,11.3
+Buskerud,2020,Kvinner,15-29 år,21611,2487,11.5
+Buskerud,2021,Kvinner,15-29 år,21520,2195,10.2
+Buskerud,2022,Kvinner,15-29 år,21858,2283,10.4
+Buskerud,2023,Kvinner,15-29 år,21995,2409,11
+Buskerud,2024,Kvinner,15-29 år,22072,2317,10.5
+Buskerud,2025,Kvinner,15-29 år,22187,2424,10.9
+Buskerud,2008,Kvinner,15-19 år,7441,386,5.2
+Buskerud,2009,Kvinner,15-19 år,7505,379,5
+Buskerud,2010,Kvinner,15-19 år,7435,399,5.4
+Buskerud,2011,Kvinner,15-19 år,7279,388,5.3
+Buskerud,2012,Kvinner,15-19 år,7479,403,5.4
+Buskerud,2013,Kvinner,15-19 år,7414,406,5.5
+Buskerud,2014,Kvinner,15-19 år,7389,417,5.6
+Buskerud,2015,Kvinner,15-19 år,7380,376,5.1
+Buskerud,2016,Kvinner,15-19 år,7450,387,5.2
+Buskerud,2017,Kvinner,15-19 år,7339,346,4.7
+Buskerud,2018,Kvinner,15-19 år,7348,368,5
+Buskerud,2019,Kvinner,15-19 år,7361,320,4.3
+Buskerud,2020,Kvinner,15-19 år,7466,335,4.5
+Buskerud,2021,Kvinner,15-19 år,7560,306,4
+Buskerud,2022,Kvinner,15-19 år,7772,358,4.6
+Buskerud,2023,Kvinner,15-19 år,7960,402,5.1
+Buskerud,2024,Kvinner,15-19 år,7999,428,5.4
+Buskerud,2025,Kvinner,15-19 år,8020,418,5.2
+Buskerud,2008,Kvinner,20-24 år,6526,767,11.8
+Buskerud,2009,Kvinner,20-24 år,6779,840,12.4
+Buskerud,2010,Kvinner,20-24 år,6996,934,13.4
+Buskerud,2011,Kvinner,20-24 år,7247,1029,14.2
+Buskerud,2012,Kvinner,20-24 år,7311,981,13.4
+Buskerud,2013,Kvinner,20-24 år,7322,1051,14.4
+Buskerud,2014,Kvinner,20-24 år,7345,1026,14
+Buskerud,2015,Kvinner,20-24 år,7255,1071,14.8
+Buskerud,2016,Kvinner,20-24 år,7065,991,14
+Buskerud,2017,Kvinner,20-24 år,7052,898,12.7
+Buskerud,2018,Kvinner,20-24 år,6938,876,12.6
+Buskerud,2019,Kvinner,20-24 år,6838,826,12.1
+Buskerud,2020,Kvinner,20-24 år,6772,809,11.9
+Buskerud,2021,Kvinner,20-24 år,6698,689,10.3
+Buskerud,2022,Kvinner,20-24 år,6739,712,10.6
+Buskerud,2023,Kvinner,20-24 år,6820,822,12.1
+Buskerud,2024,Kvinner,20-24 år,6950,748,10.8
+Buskerud,2025,Kvinner,20-24 år,7152,793,11.1
+Buskerud,2008,Kvinner,25-29 år,6383,1071,16.8
+Buskerud,2009,Kvinner,25-29 år,6527,1155,17.7
+Buskerud,2010,Kvinner,25-29 år,6774,1297,19.1
+Buskerud,2011,Kvinner,25-29 år,6937,1297,18.7
+Buskerud,2012,Kvinner,25-29 år,7074,1361,19.2
+Buskerud,2013,Kvinner,25-29 år,7218,1404,19.5
+Buskerud,2014,Kvinner,25-29 år,7480,1446,19.3
+Buskerud,2015,Kvinner,25-29 år,7574,1530,20.2
+Buskerud,2016,Kvinner,25-29 år,7683,1412,18.4
+Buskerud,2017,Kvinner,25-29 år,7654,1398,18.3
+Buskerud,2018,Kvinner,25-29 år,7594,1352,17.8
+Buskerud,2019,Kvinner,25-29 år,7555,1315,17.4
+Buskerud,2020,Kvinner,25-29 år,7373,1343,18.2
+Buskerud,2021,Kvinner,25-29 år,7262,1200,16.5
+Buskerud,2022,Kvinner,25-29 år,7347,1213,16.5
+Buskerud,2023,Kvinner,25-29 år,7215,1185,16.4
+Buskerud,2024,Kvinner,25-29 år,7123,1141,16
+Buskerud,2025,Kvinner,25-29 år,7015,1213,17.3
+Buskerud,2008,Menn,15-29 år,21333,1876,8.8
+Buskerud,2009,Menn,15-29 år,21608,2219,10.3
+Buskerud,2010,Menn,15-29 år,21999,2370,10.8
+Buskerud,2011,Menn,15-29 år,22630,2418,10.7
+Buskerud,2012,Menn,15-29 år,23190,2503,10.8
+Buskerud,2013,Menn,15-29 år,23355,2554,10.9
+Buskerud,2014,Menn,15-29 år,23557,2587,11
+Buskerud,2015,Menn,15-29 år,23823,2903,12.2
+Buskerud,2016,Menn,15-29 år,24022,2711,11.3
+Buskerud,2017,Menn,15-29 år,23878,2565,10.7
+Buskerud,2018,Menn,15-29 år,23775,2474,10.4
+Buskerud,2019,Menn,15-29 år,23703,2376,10
+Buskerud,2020,Menn,15-29 år,23578,2622,11.1
+Buskerud,2021,Menn,15-29 år,23636,2235,9.5
+Buskerud,2022,Menn,15-29 år,24012,2315,9.6
+Buskerud,2023,Menn,15-29 år,24330,2543,10.5
+Buskerud,2024,Menn,15-29 år,24455,2595,10.6
+Buskerud,2025,Menn,15-29 år,24718,2875,11.6
+Buskerud,2008,Menn,15-19 år,7690,394,5.1
+Buskerud,2009,Menn,15-19 år,7663,446,5.8
+Buskerud,2010,Menn,15-19 år,7700,477,6.2
+Buskerud,2011,Menn,15-19 år,7693,460,6
+Buskerud,2012,Menn,15-19 år,7807,424,5.4
+Buskerud,2013,Menn,15-19 år,7880,412,5.2
+Buskerud,2014,Menn,15-19 år,7943,453,5.7
+Buskerud,2015,Menn,15-19 år,8004,464,5.8
+Buskerud,2016,Menn,15-19 år,8088,489,6
+Buskerud,2017,Menn,15-19 år,7934,481,6.1
+Buskerud,2018,Menn,15-19 år,7965,427,5.4
+Buskerud,2019,Menn,15-19 år,7983,384,4.8
+Buskerud,2020,Menn,15-19 år,7971,385,4.8
+Buskerud,2021,Menn,15-19 år,8046,366,4.5
+Buskerud,2022,Menn,15-19 år,8443,471,5.6
+Buskerud,2023,Menn,15-19 år,8619,520,6
+Buskerud,2024,Menn,15-19 år,8694,525,6
+Buskerud,2025,Menn,15-19 år,8769,551,6.3
+Buskerud,2008,Menn,20-24 år,6884,779,11.3
+Buskerud,2009,Menn,20-24 år,7144,867,12.1
+Buskerud,2010,Menn,20-24 år,7421,973,13.1
+Buskerud,2011,Menn,20-24 år,7731,1002,13
+Buskerud,2012,Menn,20-24 år,7860,1052,13.4
+Buskerud,2013,Menn,20-24 år,7783,1052,13.5
+Buskerud,2014,Menn,20-24 år,7705,1036,13.4
+Buskerud,2015,Menn,20-24 år,7679,1160,15.1
+Buskerud,2016,Menn,20-24 år,7691,1066,13.9
+Buskerud,2017,Menn,20-24 år,7671,951,12.4
+Buskerud,2018,Menn,20-24 år,7647,973,12.7
+Buskerud,2019,Menn,20-24 år,7686,951,12.4
+Buskerud,2020,Menn,20-24 år,7662,1052,13.7
+Buskerud,2021,Menn,20-24 år,7660,839,11
+Buskerud,2022,Menn,20-24 år,7588,816,10.8
+Buskerud,2023,Menn,20-24 år,7728,946,12.2
+Buskerud,2024,Menn,20-24 år,7785,931,12
+Buskerud,2025,Menn,20-24 år,7940,1169,14.7
+Buskerud,2008,Menn,25-29 år,6759,703,10.4
+Buskerud,2009,Menn,25-29 år,6801,906,13.3
+Buskerud,2010,Menn,25-29 år,6878,920,13.4
+Buskerud,2011,Menn,25-29 år,7206,956,13.3
+Buskerud,2012,Menn,25-29 år,7523,1027,13.7
+Buskerud,2013,Menn,25-29 år,7692,1090,14.2
+Buskerud,2014,Menn,25-29 år,7909,1098,13.9
+Buskerud,2015,Menn,25-29 år,8140,1279,15.7
+Buskerud,2016,Menn,25-29 år,8243,1156,14
+Buskerud,2017,Menn,25-29 år,8273,1133,13.7
+Buskerud,2018,Menn,25-29 år,8163,1074,13.2
+Buskerud,2019,Menn,25-29 år,8034,1041,13
+Buskerud,2020,Menn,25-29 år,7945,1185,14.9
+Buskerud,2021,Menn,25-29 år,7930,1030,13
+Buskerud,2022,Menn,25-29 år,7981,1028,12.9
+Buskerud,2023,Menn,25-29 år,7983,1077,13.5
+Buskerud,2024,Menn,25-29 år,7976,1139,14.3
+Buskerud,2025,Menn,25-29 år,8009,1155,14.4
+Vestfold,2008,Begge kjønn,15-29 år,40296,4263,10.6
+Vestfold,2009,Begge kjønn,15-29 år,40991,4801,11.7
+Vestfold,2010,Begge kjønn,15-29 år,41658,4996,12
+Vestfold,2011,Begge kjønn,15-29 år,42171,5214,12.4
+Vestfold,2012,Begge kjønn,15-29 år,42945,5342,12.4
+Vestfold,2013,Begge kjønn,15-29 år,43101,5526,12.8
+Vestfold,2014,Begge kjønn,15-29 år,43340,5498,12.7
+Vestfold,2015,Begge kjønn,15-29 år,43672,6000,13.7
+Vestfold,2016,Begge kjønn,15-29 år,43606,5745,13.2
+Vestfold,2017,Begge kjønn,15-29 år,43614,5548,12.7
+Vestfold,2018,Begge kjønn,15-29 år,43656,5804,13.3
+Vestfold,2019,Begge kjønn,15-29 år,42962,5374,12.5
+Vestfold,2020,Begge kjønn,15-29 år,42605,5432,12.7
+Vestfold,2021,Begge kjønn,15-29 år,42438,4834,11.4
+Vestfold,2022,Begge kjønn,15-29 år,42325,4745,11.2
+Vestfold,2023,Begge kjønn,15-29 år,42537,4952,11.6
+Vestfold,2024,Begge kjønn,15-29 år,42786,4988,11.7
+Vestfold,2025,Begge kjønn,15-29 år,42744,4836,11.3
+Vestfold,2008,Begge kjønn,15-19 år,15216,844,5.5
+Vestfold,2009,Begge kjønn,15-19 år,15349,864,5.6
+Vestfold,2010,Begge kjønn,15-19 år,15460,902,5.8
+Vestfold,2011,Begge kjønn,15-19 år,15485,893,5.8
+Vestfold,2012,Begge kjønn,15-19 år,15678,894,5.7
+Vestfold,2013,Begge kjønn,15-19 år,15619,930,6
+Vestfold,2014,Begge kjønn,15-19 år,15543,874,5.6
+Vestfold,2015,Begge kjønn,15-19 år,15370,934,6.1
+Vestfold,2016,Begge kjønn,15-19 år,15352,862,5.6
+Vestfold,2017,Begge kjønn,15-19 år,15055,827,5.5
+Vestfold,2018,Begge kjønn,15-19 år,14987,890,5.9
+Vestfold,2019,Begge kjønn,15-19 år,14761,739,5
+Vestfold,2020,Begge kjønn,15-19 år,14738,612,4.2
+Vestfold,2021,Begge kjønn,15-19 år,14868,669,4.5
+Vestfold,2022,Begge kjønn,15-19 år,15172,764,5
+Vestfold,2023,Begge kjønn,15-19 år,15561,900,5.8
+Vestfold,2024,Begge kjønn,15-19 år,15837,968,6.1
+Vestfold,2025,Begge kjønn,15-19 år,15997,922,5.8
+Vestfold,2008,Begge kjønn,20-24 år,13124,1699,12.9
+Vestfold,2009,Begge kjønn,20-24 år,13519,1966,14.5
+Vestfold,2010,Begge kjønn,20-24 år,13861,2026,14.6
+Vestfold,2011,Begge kjønn,20-24 år,14044,2136,15.2
+Vestfold,2012,Begge kjønn,20-24 år,14401,2237,15.5
+Vestfold,2013,Begge kjønn,20-24 år,14349,2258,15.7
+Vestfold,2014,Begge kjønn,20-24 år,14421,2251,15.6
+Vestfold,2015,Begge kjønn,20-24 år,14530,2429,16.7
+Vestfold,2016,Begge kjønn,20-24 år,14498,2321,16
+Vestfold,2017,Begge kjønn,20-24 år,14449,2250,15.6
+Vestfold,2018,Begge kjønn,20-24 år,14397,2356,16.4
+Vestfold,2019,Begge kjønn,20-24 år,14150,2131,15.1
+Vestfold,2020,Begge kjønn,20-24 år,13857,2129,15.4
+Vestfold,2021,Begge kjønn,20-24 år,13669,1791,13.1
+Vestfold,2022,Begge kjønn,20-24 år,13372,1778,13.3
+Vestfold,2023,Begge kjønn,20-24 år,13321,1807,13.6
+Vestfold,2024,Begge kjønn,20-24 år,13384,1773,13.2
+Vestfold,2025,Begge kjønn,20-24 år,13601,1715,12.6
+Vestfold,2008,Begge kjønn,25-29 år,11956,1720,14.4
+Vestfold,2009,Begge kjønn,25-29 år,12123,1971,16.3
+Vestfold,2010,Begge kjønn,25-29 år,12337,2068,16.8
+Vestfold,2011,Begge kjønn,25-29 år,12642,2185,17.3
+Vestfold,2012,Begge kjønn,25-29 år,12866,2211,17.2
+Vestfold,2013,Begge kjønn,25-29 år,13133,2338,17.8
+Vestfold,2014,Begge kjønn,25-29 år,13376,2373,17.7
+Vestfold,2015,Begge kjønn,25-29 år,13772,2637,19.1
+Vestfold,2016,Begge kjønn,25-29 år,13756,2562,18.6
+Vestfold,2017,Begge kjønn,25-29 år,14110,2471,17.5
+Vestfold,2018,Begge kjønn,25-29 år,14272,2558,17.9
+Vestfold,2019,Begge kjønn,25-29 år,14051,2504,17.8
+Vestfold,2020,Begge kjønn,25-29 år,14010,2691,19.2
+Vestfold,2021,Begge kjønn,25-29 år,13901,2374,17.1
+Vestfold,2022,Begge kjønn,25-29 år,13781,2203,16
+Vestfold,2023,Begge kjønn,25-29 år,13655,2245,16.4
+Vestfold,2024,Begge kjønn,25-29 år,13565,2247,16.6
+Vestfold,2025,Begge kjønn,25-29 år,13146,2199,16.7
+Vestfold,2008,Kvinner,15-29 år,19599,2233,11.4
+Vestfold,2009,Kvinner,15-29 år,20014,2480,12.4
+Vestfold,2010,Kvinner,15-29 år,20319,2565,12.6
+Vestfold,2011,Kvinner,15-29 år,20472,2718,13.3
+Vestfold,2012,Kvinner,15-29 år,20886,2842,13.6
+Vestfold,2013,Kvinner,15-29 år,20919,2881,13.8
+Vestfold,2014,Kvinner,15-29 år,21041,2817,13.4
+Vestfold,2015,Kvinner,15-29 år,21034,3019,14.4
+Vestfold,2016,Kvinner,15-29 år,20981,2879,13.7
+Vestfold,2017,Kvinner,15-29 år,20901,2810,13.4
+Vestfold,2018,Kvinner,15-29 år,20836,2931,14.1
+Vestfold,2019,Kvinner,15-29 år,20378,2719,13.3
+Vestfold,2020,Kvinner,15-29 år,20155,2649,13.1
+Vestfold,2021,Kvinner,15-29 år,20003,2312,11.6
+Vestfold,2022,Kvinner,15-29 år,20042,2335,11.7
+Vestfold,2023,Kvinner,15-29 år,20164,2397,11.9
+Vestfold,2024,Kvinner,15-29 år,20220,2281,11.3
+Vestfold,2025,Kvinner,15-29 år,20135,2239,11.1
+Vestfold,2008,Kvinner,15-19 år,7423,400,5.4
+Vestfold,2009,Kvinner,15-19 år,7423,412,5.6
+Vestfold,2010,Kvinner,15-19 år,7449,389,5.2
+Vestfold,2011,Kvinner,15-19 år,7426,402,5.4
+Vestfold,2012,Kvinner,15-19 år,7563,442,5.8
+Vestfold,2013,Kvinner,15-19 år,7506,412,5.5
+Vestfold,2014,Kvinner,15-19 år,7522,394,5.2
+Vestfold,2015,Kvinner,15-19 år,7414,436,5.9
+Vestfold,2016,Kvinner,15-19 år,7422,368,5
+Vestfold,2017,Kvinner,15-19 år,7292,384,5.3
+Vestfold,2018,Kvinner,15-19 år,7261,423,5.8
+Vestfold,2019,Kvinner,15-19 år,7033,351,5
+Vestfold,2020,Kvinner,15-19 år,7072,289,4.1
+Vestfold,2021,Kvinner,15-19 år,7067,289,4.1
+Vestfold,2022,Kvinner,15-19 år,7186,342,4.8
+Vestfold,2023,Kvinner,15-19 år,7423,403,5.4
+Vestfold,2024,Kvinner,15-19 år,7602,423,5.6
+Vestfold,2025,Kvinner,15-19 år,7601,398,5.2
+Vestfold,2008,Kvinner,20-24 år,6467,871,13.5
+Vestfold,2009,Kvinner,20-24 år,6698,971,14.5
+Vestfold,2010,Kvinner,20-24 år,6793,1002,14.8
+Vestfold,2011,Kvinner,20-24 år,6813,1081,15.9
+Vestfold,2012,Kvinner,20-24 år,6972,1153,16.5
+Vestfold,2013,Kvinner,20-24 år,6885,1148,16.7
+Vestfold,2014,Kvinner,20-24 år,6861,1098,16
+Vestfold,2015,Kvinner,20-24 år,6871,1165,17
+Vestfold,2016,Kvinner,20-24 år,6797,1086,16
+Vestfold,2017,Kvinner,20-24 år,6760,1059,15.7
+Vestfold,2018,Kvinner,20-24 år,6675,1105,16.6
+Vestfold,2019,Kvinner,20-24 år,6606,995,15.1
+Vestfold,2020,Kvinner,20-24 år,6388,960,15
+Vestfold,2021,Kvinner,20-24 år,6343,796,12.5
+Vestfold,2022,Kvinner,20-24 år,6290,836,13.3
+Vestfold,2023,Kvinner,20-24 år,6214,814,13.1
+Vestfold,2024,Kvinner,20-24 år,6116,733,12
+Vestfold,2025,Kvinner,20-24 år,6258,720,11.5
+Vestfold,2008,Kvinner,25-29 år,5709,962,16.9
+Vestfold,2009,Kvinner,25-29 år,5893,1097,18.6
+Vestfold,2010,Kvinner,25-29 år,6077,1174,19.3
+Vestfold,2011,Kvinner,25-29 år,6233,1235,19.8
+Vestfold,2012,Kvinner,25-29 år,6351,1247,19.6
+Vestfold,2013,Kvinner,25-29 år,6528,1321,20.2
+Vestfold,2014,Kvinner,25-29 år,6658,1325,19.9
+Vestfold,2015,Kvinner,25-29 år,6749,1418,21
+Vestfold,2016,Kvinner,25-29 år,6762,1425,21.1
+Vestfold,2017,Kvinner,25-29 år,6849,1367,20
+Vestfold,2018,Kvinner,25-29 år,6900,1403,20.3
+Vestfold,2019,Kvinner,25-29 år,6739,1373,20.4
+Vestfold,2020,Kvinner,25-29 år,6695,1400,20.9
+Vestfold,2021,Kvinner,25-29 år,6593,1227,18.6
+Vestfold,2022,Kvinner,25-29 år,6566,1157,17.6
+Vestfold,2023,Kvinner,25-29 år,6527,1180,18.1
+Vestfold,2024,Kvinner,25-29 år,6502,1125,17.3
+Vestfold,2025,Kvinner,25-29 år,6276,1121,17.9
+Vestfold,2008,Menn,15-29 år,20697,2030,9.8
+Vestfold,2009,Menn,15-29 år,20977,2321,11.1
+Vestfold,2010,Menn,15-29 år,21339,2431,11.4
+Vestfold,2011,Menn,15-29 år,21699,2496,11.5
+Vestfold,2012,Menn,15-29 år,22059,2500,11.3
+Vestfold,2013,Menn,15-29 år,22182,2645,11.9
+Vestfold,2014,Menn,15-29 år,22299,2681,12
+Vestfold,2015,Menn,15-29 år,22638,2981,13.2
+Vestfold,2016,Menn,15-29 år,22625,2866,12.7
+Vestfold,2017,Menn,15-29 år,22713,2738,12.1
+Vestfold,2018,Menn,15-29 år,22820,2873,12.6
+Vestfold,2019,Menn,15-29 år,22584,2655,11.8
+Vestfold,2020,Menn,15-29 år,22450,2783,12.4
+Vestfold,2021,Menn,15-29 år,22435,2522,11.2
+Vestfold,2022,Menn,15-29 år,22283,2410,10.8
+Vestfold,2023,Menn,15-29 år,22373,2555,11.4
+Vestfold,2024,Menn,15-29 år,22566,2707,12
+Vestfold,2025,Menn,15-29 år,22609,2597,11.5
+Vestfold,2008,Menn,15-19 år,7793,444,5.7
+Vestfold,2009,Menn,15-19 år,7926,452,5.7
+Vestfold,2010,Menn,15-19 år,8011,513,6.4
+Vestfold,2011,Menn,15-19 år,8059,491,6.1
+Vestfold,2012,Menn,15-19 år,8115,452,5.6
+Vestfold,2013,Menn,15-19 år,8113,518,6.4
+Vestfold,2014,Menn,15-19 år,8021,480,6
+Vestfold,2015,Menn,15-19 år,7956,498,6.3
+Vestfold,2016,Menn,15-19 år,7930,494,6.2
+Vestfold,2017,Menn,15-19 år,7763,443,5.7
+Vestfold,2018,Menn,15-19 år,7726,467,6
+Vestfold,2019,Menn,15-19 år,7728,388,5
+Vestfold,2020,Menn,15-19 år,7666,323,4.2
+Vestfold,2021,Menn,15-19 år,7801,380,4.9
+Vestfold,2022,Menn,15-19 år,7986,422,5.3
+Vestfold,2023,Menn,15-19 år,8138,497,6.1
+Vestfold,2024,Menn,15-19 år,8235,545,6.6
+Vestfold,2025,Menn,15-19 år,8396,524,6.2
+Vestfold,2008,Menn,20-24 år,6657,828,12.4
+Vestfold,2009,Menn,20-24 år,6821,995,14.6
+Vestfold,2010,Menn,20-24 år,7068,1024,14.5
+Vestfold,2011,Menn,20-24 år,7231,1055,14.6
+Vestfold,2012,Menn,20-24 år,7429,1084,14.6
+Vestfold,2013,Menn,20-24 år,7464,1110,14.9
+Vestfold,2014,Menn,20-24 år,7560,1153,15.3
+Vestfold,2015,Menn,20-24 år,7659,1264,16.5
+Vestfold,2016,Menn,20-24 år,7701,1235,16
+Vestfold,2017,Menn,20-24 år,7689,1191,15.5
+Vestfold,2018,Menn,20-24 år,7722,1251,16.2
+Vestfold,2019,Menn,20-24 år,7544,1136,15.1
+Vestfold,2020,Menn,20-24 år,7469,1169,15.7
+Vestfold,2021,Menn,20-24 år,7326,995,13.6
+Vestfold,2022,Menn,20-24 år,7082,942,13.3
+Vestfold,2023,Menn,20-24 år,7107,993,14
+Vestfold,2024,Menn,20-24 år,7268,1040,14.3
+Vestfold,2025,Menn,20-24 år,7343,995,13.6
+Vestfold,2008,Menn,25-29 år,6247,758,12.1
+Vestfold,2009,Menn,25-29 år,6230,874,14
+Vestfold,2010,Menn,25-29 år,6260,894,14.3
+Vestfold,2011,Menn,25-29 år,6409,950,14.8
+Vestfold,2012,Menn,25-29 år,6515,964,14.8
+Vestfold,2013,Menn,25-29 år,6605,1017,15.4
+Vestfold,2014,Menn,25-29 år,6718,1048,15.6
+Vestfold,2015,Menn,25-29 år,7023,1219,17.4
+Vestfold,2016,Menn,25-29 år,6994,1137,16.3
+Vestfold,2017,Menn,25-29 år,7261,1104,15.2
+Vestfold,2018,Menn,25-29 år,7372,1155,15.7
+Vestfold,2019,Menn,25-29 år,7312,1131,15.5
+Vestfold,2020,Menn,25-29 år,7315,1291,17.6
+Vestfold,2021,Menn,25-29 år,7308,1147,15.7
+Vestfold,2022,Menn,25-29 år,7215,1046,14.5
+Vestfold,2023,Menn,25-29 år,7128,1065,14.9
+Vestfold,2024,Menn,25-29 år,7063,1122,15.9
+Vestfold,2025,Menn,25-29 år,6870,1078,15.7
+Telemark,2008,Begge kjønn,15-29 år,30106,2989,9.9
+Telemark,2009,Begge kjønn,15-29 år,30529,3395,11.1
+Telemark,2010,Begge kjønn,15-29 år,31033,3716,12
+Telemark,2011,Begge kjønn,15-29 år,31444,3664,11.7
+Telemark,2012,Begge kjønn,15-29 år,31860,3976,12.5
+Telemark,2013,Begge kjønn,15-29 år,32058,3930,12.3
+Telemark,2014,Begge kjønn,15-29 år,32122,4163,13
+Telemark,2015,Begge kjønn,15-29 år,32212,4346,13.5
+Telemark,2016,Begge kjønn,15-29 år,32284,4065,12.6
+Telemark,2017,Begge kjønn,15-29 år,31910,3759,11.8
+Telemark,2018,Begge kjønn,15-29 år,31642,3775,11.9
+Telemark,2019,Begge kjønn,15-29 år,30968,3468,11.2
+Telemark,2020,Begge kjønn,15-29 år,30402,3609,11.9
+Telemark,2021,Begge kjønn,15-29 år,29867,3167,10.6
+Telemark,2022,Begge kjønn,15-29 år,29827,3249,10.9
+Telemark,2023,Begge kjønn,15-29 år,29966,3354,11.2
+Telemark,2024,Begge kjønn,15-29 år,30127,3306,11
+Telemark,2025,Begge kjønn,15-29 år,30076,3373,11.2
+Telemark,2008,Begge kjønn,15-19 år,11380,616,5.4
+Telemark,2009,Begge kjønn,15-19 år,11403,641,5.6
+Telemark,2010,Begge kjønn,15-19 år,11437,693,6.1
+Telemark,2011,Begge kjønn,15-19 år,11366,635,5.6
+Telemark,2012,Begge kjønn,15-19 år,11291,649,5.7
+Telemark,2013,Begge kjønn,15-19 år,11260,614,5.5
+Telemark,2014,Begge kjønn,15-19 år,11172,650,5.8
+Telemark,2015,Begge kjønn,15-19 år,11000,626,5.7
+Telemark,2016,Begge kjønn,15-19 år,10971,607,5.5
+Telemark,2017,Begge kjønn,15-19 år,10748,592,5.5
+Telemark,2018,Begge kjønn,15-19 år,10694,583,5.5
+Telemark,2019,Begge kjønn,15-19 år,10454,476,4.6
+Telemark,2020,Begge kjønn,15-19 år,10355,454,4.4
+Telemark,2021,Begge kjønn,15-19 år,10203,423,4.1
+Telemark,2022,Begge kjønn,15-19 år,10337,504,4.9
+Telemark,2023,Begge kjønn,15-19 år,10491,592,5.6
+Telemark,2024,Begge kjønn,15-19 år,10746,631,5.9
+Telemark,2025,Begge kjønn,15-19 år,10768,632,5.9
+Telemark,2008,Begge kjønn,20-24 år,10013,1178,11.8
+Telemark,2009,Begge kjønn,20-24 år,10355,1386,13.4
+Telemark,2010,Begge kjønn,20-24 år,10690,1581,14.8
+Telemark,2011,Begge kjønn,20-24 år,11001,1543,14
+Telemark,2012,Begge kjønn,20-24 år,11180,1716,15.3
+Telemark,2013,Begge kjønn,20-24 år,11159,1694,15.2
+Telemark,2014,Begge kjønn,20-24 år,11059,1705,15.4
+Telemark,2015,Begge kjønn,20-24 år,11040,1794,16.2
+Telemark,2016,Begge kjønn,20-24 år,10860,1708,15.7
+Telemark,2017,Begge kjønn,20-24 år,10640,1467,13.8
+Telemark,2018,Begge kjønn,20-24 år,10651,1468,13.8
+Telemark,2019,Begge kjønn,20-24 år,10417,1381,13.3
+Telemark,2020,Begge kjønn,20-24 år,10170,1406,13.8
+Telemark,2021,Begge kjønn,20-24 år,9928,1144,11.5
+Telemark,2022,Begge kjønn,20-24 år,9773,1244,12.7
+Telemark,2023,Begge kjønn,20-24 år,9724,1210,12.4
+Telemark,2024,Begge kjønn,20-24 år,9737,1189,12.2
+Telemark,2025,Begge kjønn,20-24 år,9806,1234,12.6
+Telemark,2008,Begge kjønn,25-29 år,8713,1195,13.7
+Telemark,2009,Begge kjønn,25-29 år,8771,1368,15.6
+Telemark,2010,Begge kjønn,25-29 år,8906,1442,16.2
+Telemark,2011,Begge kjønn,25-29 år,9077,1486,16.4
+Telemark,2012,Begge kjønn,25-29 år,9389,1611,17.2
+Telemark,2013,Begge kjønn,25-29 år,9639,1622,16.8
+Telemark,2014,Begge kjønn,25-29 år,9891,1808,18.3
+Telemark,2015,Begge kjønn,25-29 år,10172,1926,18.9
+Telemark,2016,Begge kjønn,25-29 år,10453,1750,16.7
+Telemark,2017,Begge kjønn,25-29 år,10522,1700,16.2
+Telemark,2018,Begge kjønn,25-29 år,10297,1724,16.7
+Telemark,2019,Begge kjønn,25-29 år,10097,1611,16
+Telemark,2020,Begge kjønn,25-29 år,9877,1749,17.7
+Telemark,2021,Begge kjønn,25-29 år,9736,1600,16.4
+Telemark,2022,Begge kjønn,25-29 år,9717,1501,15.4
+Telemark,2023,Begge kjønn,25-29 år,9751,1552,15.9
+Telemark,2024,Begge kjønn,25-29 år,9644,1486,15.4
+Telemark,2025,Begge kjønn,25-29 år,9502,1507,15.9
+Telemark,2008,Kvinner,15-29 år,14615,1474,10.1
+Telemark,2009,Kvinner,15-29 år,14785,1624,11
+Telemark,2010,Kvinner,15-29 år,15019,1858,12.4
+Telemark,2011,Kvinner,15-29 år,15199,1799,11.8
+Telemark,2012,Kvinner,15-29 år,15414,1991,12.9
+Telemark,2013,Kvinner,15-29 år,15439,1900,12.3
+Telemark,2014,Kvinner,15-29 år,15468,1996,12.9
+Telemark,2015,Kvinner,15-29 år,15442,2045,13.2
+Telemark,2016,Kvinner,15-29 år,15460,1953,12.6
+Telemark,2017,Kvinner,15-29 år,15222,1799,11.8
+Telemark,2018,Kvinner,15-29 år,15082,1830,12.1
+Telemark,2019,Kvinner,15-29 år,14769,1664,11.3
+Telemark,2020,Kvinner,15-29 år,14484,1732,12
+Telemark,2021,Kvinner,15-29 år,14245,1577,11.1
+Telemark,2022,Kvinner,15-29 år,14306,1581,11.1
+Telemark,2023,Kvinner,15-29 år,14318,1606,11.2
+Telemark,2024,Kvinner,15-29 år,14384,1512,10.5
+Telemark,2025,Kvinner,15-29 år,14316,1536,10.7
+Telemark,2008,Kvinner,15-19 år,5527,256,4.6
+Telemark,2009,Kvinner,15-19 år,5526,287,5.2
+Telemark,2010,Kvinner,15-19 år,5528,310,5.6
+Telemark,2011,Kvinner,15-19 år,5489,273,5
+Telemark,2012,Kvinner,15-19 år,5490,295,5.4
+Telemark,2013,Kvinner,15-19 år,5450,280,5.1
+Telemark,2014,Kvinner,15-19 år,5459,297,5.4
+Telemark,2015,Kvinner,15-19 år,5378,293,5.4
+Telemark,2016,Kvinner,15-19 år,5362,265,4.9
+Telemark,2017,Kvinner,15-19 år,5182,242,4.7
+Telemark,2018,Kvinner,15-19 år,5161,255,4.9
+Telemark,2019,Kvinner,15-19 år,5078,199,3.9
+Telemark,2020,Kvinner,15-19 år,5032,200,4
+Telemark,2021,Kvinner,15-19 år,4958,208,4.2
+Telemark,2022,Kvinner,15-19 år,4995,223,4.5
+Telemark,2023,Kvinner,15-19 år,5032,265,5.3
+Telemark,2024,Kvinner,15-19 år,5122,242,4.7
+Telemark,2025,Kvinner,15-19 år,5114,262,5.1
+Telemark,2008,Kvinner,20-24 år,4834,554,11.5
+Telemark,2009,Kvinner,20-24 år,5016,633,12.6
+Telemark,2010,Kvinner,20-24 år,5174,781,15.1
+Telemark,2011,Kvinner,20-24 år,5309,740,13.9
+Telemark,2012,Kvinner,20-24 år,5373,841,15.7
+Telemark,2013,Kvinner,20-24 år,5334,802,15
+Telemark,2014,Kvinner,20-24 år,5249,801,15.3
+Telemark,2015,Kvinner,20-24 år,5196,797,15.3
+Telemark,2016,Kvinner,20-24 år,5071,759,15
+Telemark,2017,Kvinner,20-24 år,5016,658,13.1
+Telemark,2018,Kvinner,20-24 år,5015,684,13.6
+Telemark,2019,Kvinner,20-24 år,4917,614,12.5
+Telemark,2020,Kvinner,20-24 år,4803,613,12.8
+Telemark,2021,Kvinner,20-24 år,4701,512,10.9
+Telemark,2022,Kvinner,20-24 år,4649,568,12.2
+Telemark,2023,Kvinner,20-24 år,4621,538,11.6
+Telemark,2024,Kvinner,20-24 år,4642,531,11.4
+Telemark,2025,Kvinner,20-24 år,4653,511,11
+Telemark,2008,Kvinner,25-29 år,4254,664,15.6
+Telemark,2009,Kvinner,25-29 år,4243,704,16.6
+Telemark,2010,Kvinner,25-29 år,4317,767,17.8
+Telemark,2011,Kvinner,25-29 år,4401,786,17.9
+Telemark,2012,Kvinner,25-29 år,4551,855,18.8
+Telemark,2013,Kvinner,25-29 år,4655,818,17.6
+Telemark,2014,Kvinner,25-29 år,4760,898,18.9
+Telemark,2015,Kvinner,25-29 år,4868,955,19.6
+Telemark,2016,Kvinner,25-29 år,5027,929,18.5
+Telemark,2017,Kvinner,25-29 år,5024,899,17.9
+Telemark,2018,Kvinner,25-29 år,4906,891,18.2
+Telemark,2019,Kvinner,25-29 år,4774,851,17.8
+Telemark,2020,Kvinner,25-29 år,4649,919,19.8
+Telemark,2021,Kvinner,25-29 år,4586,857,18.7
+Telemark,2022,Kvinner,25-29 år,4662,790,16.9
+Telemark,2023,Kvinner,25-29 år,4665,803,17.2
+Telemark,2024,Kvinner,25-29 år,4620,739,16
+Telemark,2025,Kvinner,25-29 år,4549,763,16.8
+Telemark,2008,Menn,15-29 år,15491,1515,9.8
+Telemark,2009,Menn,15-29 år,15744,1771,11.2
+Telemark,2010,Menn,15-29 år,16014,1858,11.6
+Telemark,2011,Menn,15-29 år,16245,1865,11.5
+Telemark,2012,Menn,15-29 år,16446,1985,12.1
+Telemark,2013,Menn,15-29 år,16619,2030,12.2
+Telemark,2014,Menn,15-29 år,16654,2167,13
+Telemark,2015,Menn,15-29 år,16770,2301,13.7
+Telemark,2016,Menn,15-29 år,16824,2112,12.6
+Telemark,2017,Menn,15-29 år,16688,1960,11.7
+Telemark,2018,Menn,15-29 år,16560,1945,11.7
+Telemark,2019,Menn,15-29 år,16199,1804,11.1
+Telemark,2020,Menn,15-29 år,15918,1877,11.8
+Telemark,2021,Menn,15-29 år,15622,1590,10.2
+Telemark,2022,Menn,15-29 år,15521,1668,10.7
+Telemark,2023,Menn,15-29 år,15648,1748,11.2
+Telemark,2024,Menn,15-29 år,15743,1794,11.4
+Telemark,2025,Menn,15-29 år,15760,1837,11.7
+Telemark,2008,Menn,15-19 år,5853,360,6.2
+Telemark,2009,Menn,15-19 år,5877,354,6
+Telemark,2010,Menn,15-19 år,5909,383,6.5
+Telemark,2011,Menn,15-19 år,5877,362,6.2
+Telemark,2012,Menn,15-19 år,5801,354,6.1
+Telemark,2013,Menn,15-19 år,5810,334,5.7
+Telemark,2014,Menn,15-19 år,5713,353,6.2
+Telemark,2015,Menn,15-19 år,5622,333,5.9
+Telemark,2016,Menn,15-19 år,5609,342,6.1
+Telemark,2017,Menn,15-19 år,5566,350,6.3
+Telemark,2018,Menn,15-19 år,5533,328,5.9
+Telemark,2019,Menn,15-19 år,5376,277,5.2
+Telemark,2020,Menn,15-19 år,5323,254,4.8
+Telemark,2021,Menn,15-19 år,5245,215,4.1
+Telemark,2022,Menn,15-19 år,5342,281,5.3
+Telemark,2023,Menn,15-19 år,5459,327,6
+Telemark,2024,Menn,15-19 år,5624,389,6.9
+Telemark,2025,Menn,15-19 år,5654,370,6.5
+Telemark,2008,Menn,20-24 år,5179,624,12
+Telemark,2009,Menn,20-24 år,5339,753,14.1
+Telemark,2010,Menn,20-24 år,5516,800,14.5
+Telemark,2011,Menn,20-24 år,5692,803,14.1
+Telemark,2012,Menn,20-24 år,5807,875,15.1
+Telemark,2013,Menn,20-24 år,5825,892,15.3
+Telemark,2014,Menn,20-24 år,5810,904,15.6
+Telemark,2015,Menn,20-24 år,5844,997,17.1
+Telemark,2016,Menn,20-24 år,5789,949,16.4
+Telemark,2017,Menn,20-24 år,5624,809,14.4
+Telemark,2018,Menn,20-24 år,5636,784,13.9
+Telemark,2019,Menn,20-24 år,5500,767,13.9
+Telemark,2020,Menn,20-24 år,5367,793,14.8
+Telemark,2021,Menn,20-24 år,5227,632,12.1
+Telemark,2022,Menn,20-24 år,5124,676,13.2
+Telemark,2023,Menn,20-24 år,5103,672,13.2
+Telemark,2024,Menn,20-24 år,5095,658,12.9
+Telemark,2025,Menn,20-24 år,5153,723,14
+Telemark,2008,Menn,25-29 år,4459,531,11.9
+Telemark,2009,Menn,25-29 år,4528,664,14.7
+Telemark,2010,Menn,25-29 år,4589,675,14.7
+Telemark,2011,Menn,25-29 år,4676,700,15
+Telemark,2012,Menn,25-29 år,4838,756,15.6
+Telemark,2013,Menn,25-29 år,4984,804,16.1
+Telemark,2014,Menn,25-29 år,5131,910,17.7
+Telemark,2015,Menn,25-29 år,5304,971,18.3
+Telemark,2016,Menn,25-29 år,5426,821,15.1
+Telemark,2017,Menn,25-29 år,5498,801,14.6
+Telemark,2018,Menn,25-29 år,5391,833,15.5
+Telemark,2019,Menn,25-29 år,5323,760,14.3
+Telemark,2020,Menn,25-29 år,5228,830,15.9
+Telemark,2021,Menn,25-29 år,5150,743,14.4
+Telemark,2022,Menn,25-29 år,5055,711,14.1
+Telemark,2023,Menn,25-29 år,5086,749,14.7
+Telemark,2024,Menn,25-29 år,5024,747,14.9
+Telemark,2025,Menn,25-29 år,4953,744,15
+Norge,2008,Begge kjønn,15-29 år,915103,85492,9.3
+Norge,2009,Begge kjønn,15-29 år,932306,96696,10.4
+Norge,2010,Begge kjønn,15-29 år,954819,103784,10.9
+Norge,2011,Begge kjønn,15-29 år,976457,104496,10.7
+Norge,2012,Begge kjønn,15-29 år,995941,106717,10.7
+Norge,2013,Begge kjønn,15-29 år,1010805,112057,11.1
+Norge,2014,Begge kjønn,15-29 år,1023966,113517,11.1
+Norge,2015,Begge kjønn,15-29 år,1033172,124818,12.1
+Norge,2016,Begge kjønn,15-29 år,1036673,121000,11.7
+Norge,2017,Begge kjønn,15-29 år,1036263,113374,10.9
+Norge,2018,Begge kjønn,15-29 år,1034400,111106,10.7
+Norge,2019,Begge kjønn,15-29 år,1030621,108562,10.5
+Norge,2020,Begge kjønn,15-29 år,1022429,112419,11
+Norge,2021,Begge kjønn,15-29 år,1019907,96584,9.5
+Norge,2022,Begge kjønn,15-29 år,1026774,97162,9.5
+Norge,2023,Begge kjønn,15-29 år,1036594,102259,9.9
+Norge,2024,Begge kjønn,15-29 år,1044101,102976,9.9
+Norge,2025,Begge kjønn,15-29 år,1047216,105314,10.1
+Norge,2008,Begge kjønn,15-19 år,319050,15391,4.8
+Norge,2009,Begge kjønn,15-19 år,321809,16296,5.1
+Norge,2010,Begge kjønn,15-19 år,324025,17638,5.4
+Norge,2011,Begge kjønn,15-19 år,324809,17362,5.3
+Norge,2012,Begge kjønn,15-19 år,326272,16410,5
+Norge,2013,Begge kjønn,15-19 år,326251,17012,5.2
+Norge,2014,Begge kjønn,15-19 år,326919,17571,5.4
+Norge,2015,Begge kjønn,15-19 år,326639,18022,5.5
+Norge,2016,Begge kjønn,15-19 år,325698,17554,5.4
+Norge,2017,Begge kjønn,15-19 år,322070,16490,5.1
+Norge,2018,Begge kjønn,15-19 år,320403,16061,5
+Norge,2019,Begge kjønn,15-19 år,318708,15025,4.7
+Norge,2020,Begge kjønn,15-19 år,316624,13493,4.3
+Norge,2021,Begge kjønn,15-19 år,318145,12793,4
+Norge,2022,Begge kjønn,15-19 år,324967,14325,4.4
+Norge,2023,Begge kjønn,15-19 år,332393,16823,5.1
+Norge,2024,Begge kjønn,15-19 år,339605,17809,5.2
+Norge,2025,Begge kjønn,15-19 år,344541,17557,5.1
+Norge,2008,Begge kjønn,20-24 år,293877,32226,11
+Norge,2009,Begge kjønn,20-24 år,304237,37609,12.4
+Norge,2010,Begge kjønn,20-24 år,318186,40757,12.8
+Norge,2011,Begge kjønn,20-24 år,329888,41363,12.5
+Norge,2012,Begge kjønn,20-24 år,338906,42570,12.6
+Norge,2013,Begge kjønn,20-24 år,342708,44754,13.1
+Norge,2014,Begge kjønn,20-24 år,344578,44150,12.8
+Norge,2015,Begge kjønn,20-24 år,344081,48114,14
+Norge,2016,Begge kjønn,20-24 år,343252,46355,13.5
+Norge,2017,Begge kjønn,20-24 år,342573,42790,12.5
+Norge,2018,Begge kjønn,20-24 år,341998,42202,12.3
+Norge,2019,Begge kjønn,20-24 år,341042,41094,12
+Norge,2020,Begge kjønn,20-24 år,338247,42532,12.6
+Norge,2021,Begge kjønn,20-24 år,335661,35425,10.6
+Norge,2022,Begge kjønn,20-24 år,333801,35653,10.7
+Norge,2023,Begge kjønn,20-24 år,334526,36682,11
+Norge,2024,Begge kjønn,20-24 år,334529,36086,10.8
+Norge,2025,Begge kjønn,20-24 år,335207,37587,11.2
+Norge,2008,Begge kjønn,25-29 år,302176,37875,12.5
+Norge,2009,Begge kjønn,25-29 år,306260,42791,14
+Norge,2010,Begge kjønn,25-29 år,312608,45389,14.5
+Norge,2011,Begge kjønn,25-29 år,321760,45771,14.2
+Norge,2012,Begge kjønn,25-29 år,330763,47737,14.4
+Norge,2013,Begge kjønn,25-29 år,341846,50291,14.7
+Norge,2014,Begge kjønn,25-29 år,352469,51796,14.7
+Norge,2015,Begge kjønn,25-29 år,362452,58682,16.2
+Norge,2016,Begge kjønn,25-29 år,367723,57091,15.5
+Norge,2017,Begge kjønn,25-29 år,371620,54094,14.6
+Norge,2018,Begge kjønn,25-29 år,371999,52843,14.2
+Norge,2019,Begge kjønn,25-29 år,370871,52443,14.1
+Norge,2020,Begge kjønn,25-29 år,367558,56394,15.3
+Norge,2021,Begge kjønn,25-29 år,366101,48366,13.2
+Norge,2022,Begge kjønn,25-29 år,368006,47184,12.8
+Norge,2023,Begge kjønn,25-29 år,369675,48754,13.2
+Norge,2024,Begge kjønn,25-29 år,369967,49081,13.3
+Norge,2025,Begge kjønn,25-29 år,367468,50170,13.7
+Norge,2008,Kvinner,15-29 år,447821,44817,10
+Norge,2009,Kvinner,15-29 år,456257,49417,10.8
+Norge,2010,Kvinner,15-29 år,467028,53023,11.4
+Norge,2011,Kvinner,15-29 år,476733,54226,11.4
+Norge,2012,Kvinner,15-29 år,485713,56174,11.6
+Norge,2013,Kvinner,15-29 år,493286,58360,11.8
+Norge,2014,Kvinner,15-29 år,499183,58237,11.7
+Norge,2015,Kvinner,15-29 år,503197,62008,12.3
+Norge,2016,Kvinner,15-29 år,503974,60298,12
+Norge,2017,Kvinner,15-29 år,503150,56731,11.3
+Norge,2018,Kvinner,15-29 år,502371,55578,11.1
+Norge,2019,Kvinner,15-29 år,500513,54278,10.8
+Norge,2020,Kvinner,15-29 år,496491,54253,10.9
+Norge,2021,Kvinner,15-29 år,495090,47489,9.6
+Norge,2022,Kvinner,15-29 år,499605,48408,9.7
+Norge,2023,Kvinner,15-29 år,504299,50177,9.9
+Norge,2024,Kvinner,15-29 år,507457,49461,9.7
+Norge,2025,Kvinner,15-29 år,508246,49710,9.8
+Norge,2008,Kvinner,15-19 år,155189,6911,4.5
+Norge,2009,Kvinner,15-19 år,156068,7285,4.7
+Norge,2010,Kvinner,15-19 år,156792,7687,4.9
+Norge,2011,Kvinner,15-19 år,157069,7782,5
+Norge,2012,Kvinner,15-19 år,158121,7828,5
+Norge,2013,Kvinner,15-19 år,158181,7990,5.1
+Norge,2014,Kvinner,15-19 år,158626,8069,5.1
+Norge,2015,Kvinner,15-19 år,158346,8087,5.1
+Norge,2016,Kvinner,15-19 år,157503,7852,5
+Norge,2017,Kvinner,15-19 år,155770,7068,4.5
+Norge,2018,Kvinner,15-19 år,155187,7066,4.6
+Norge,2019,Kvinner,15-19 år,154867,6933,4.5
+Norge,2020,Kvinner,15-19 år,154355,5967,3.9
+Norge,2021,Kvinner,15-19 år,155153,6026,3.9
+Norge,2022,Kvinner,15-19 år,158324,6681,4.2
+Norge,2023,Kvinner,15-19 år,161324,7569,4.7
+Norge,2024,Kvinner,15-19 år,164049,7790,4.7
+Norge,2025,Kvinner,15-19 år,166275,7471,4.5
+Norge,2008,Kvinner,20-24 år,143913,16052,11.2
+Norge,2009,Kvinner,20-24 år,149222,18480,12.4
+Norge,2010,Kvinner,20-24 år,156210,20128,12.9
+Norge,2011,Kvinner,20-24 år,161915,20793,12.8
+Norge,2012,Kvinner,20-24 år,165554,21500,13
+Norge,2013,Kvinner,20-24 år,166972,22058,13.2
+Norge,2014,Kvinner,20-24 år,167375,21378,12.8
+Norge,2015,Kvinner,20-24 år,166761,22339,13.4
+Norge,2016,Kvinner,20-24 år,165740,21693,13.1
+Norge,2017,Kvinner,20-24 år,165446,20307,12.3
+Norge,2018,Kvinner,20-24 år,165229,19916,12.1
+Norge,2019,Kvinner,20-24 år,164612,19144,11.6
+Norge,2020,Kvinner,20-24 år,163141,19049,11.7
+Norge,2021,Kvinner,20-24 år,162038,16105,9.9
+Norge,2022,Kvinner,20-24 år,161886,16713,10.3
+Norge,2023,Kvinner,20-24 år,162637,17126,10.5
+Norge,2024,Kvinner,20-24 år,162922,16559,10.2
+Norge,2025,Kvinner,20-24 år,162885,16622,10.2
+Norge,2008,Kvinner,25-29 år,148719,21854,14.7
+Norge,2009,Kvinner,25-29 år,150967,23652,15.7
+Norge,2010,Kvinner,25-29 år,154026,25208,16.4
+Norge,2011,Kvinner,25-29 år,157749,25651,16.3
+Norge,2012,Kvinner,25-29 år,162038,26846,16.6
+Norge,2013,Kvinner,25-29 år,168133,28312,16.8
+Norge,2014,Kvinner,25-29 år,173182,28790,16.6
+Norge,2015,Kvinner,25-29 år,178090,31582,17.7
+Norge,2016,Kvinner,25-29 år,180731,30753,17
+Norge,2017,Kvinner,25-29 år,181934,29356,16.1
+Norge,2018,Kvinner,25-29 år,181955,28596,15.7
+Norge,2019,Kvinner,25-29 år,181034,28201,15.6
+Norge,2020,Kvinner,25-29 år,178995,29237,16.3
+Norge,2021,Kvinner,25-29 år,177899,25358,14.3
+Norge,2022,Kvinner,25-29 år,179395,25014,13.9
+Norge,2023,Kvinner,25-29 år,180338,25482,14.1
+Norge,2024,Kvinner,25-29 år,180486,25112,13.9
+Norge,2025,Kvinner,25-29 år,179086,25617,14.3
+Norge,2008,Menn,15-29 år,467282,40675,8.7
+Norge,2009,Menn,15-29 år,476049,47279,9.9
+Norge,2010,Menn,15-29 år,487791,50761,10.4
+Norge,2011,Menn,15-29 år,499724,50270,10.1
+Norge,2012,Menn,15-29 år,510228,50543,9.9
+Norge,2013,Menn,15-29 år,517519,53697,10.4
+Norge,2014,Menn,15-29 år,524783,55280,10.5
+Norge,2015,Menn,15-29 år,529975,62810,11.9
+Norge,2016,Menn,15-29 år,532699,60702,11.4
+Norge,2017,Menn,15-29 år,533113,56643,10.6
+Norge,2018,Menn,15-29 år,532029,55528,10.4
+Norge,2019,Menn,15-29 år,530108,54284,10.2
+Norge,2020,Menn,15-29 år,525938,58166,11.1
+Norge,2021,Menn,15-29 år,524817,49095,9.4
+Norge,2022,Menn,15-29 år,527169,48754,9.2
+Norge,2023,Menn,15-29 år,532295,52082,9.8
+Norge,2024,Menn,15-29 år,536644,53515,10
+Norge,2025,Menn,15-29 år,538970,55604,10.3
+Norge,2008,Menn,15-19 år,163861,8480,5.2
+Norge,2009,Menn,15-19 år,165741,9011,5.4
+Norge,2010,Menn,15-19 år,167233,9951,6
+Norge,2011,Menn,15-19 år,167740,9580,5.7
+Norge,2012,Menn,15-19 år,168151,8582,5.1
+Norge,2013,Menn,15-19 år,168070,9022,5.4
+Norge,2014,Menn,15-19 år,168293,9502,5.6
+Norge,2015,Menn,15-19 år,168293,9935,5.9
+Norge,2016,Menn,15-19 år,168195,9702,5.8
+Norge,2017,Menn,15-19 år,166300,9422,5.7
+Norge,2018,Menn,15-19 år,165216,8995,5.4
+Norge,2019,Menn,15-19 år,163841,8092,4.9
+Norge,2020,Menn,15-19 år,162269,7526,4.6
+Norge,2021,Menn,15-19 år,162992,6767,4.2
+Norge,2022,Menn,15-19 år,166643,7644,4.6
+Norge,2023,Menn,15-19 år,171069,9254,5.4
+Norge,2024,Menn,15-19 år,175556,10019,5.7
+Norge,2025,Menn,15-19 år,178266,10086,5.7
+Norge,2008,Menn,20-24 år,149964,16174,10.8
+Norge,2009,Menn,20-24 år,155015,19129,12.3
+Norge,2010,Menn,20-24 år,161976,20629,12.7
+Norge,2011,Menn,20-24 år,167973,20570,12.2
+Norge,2012,Menn,20-24 år,173352,21070,12.2
+Norge,2013,Menn,20-24 år,175736,22696,12.9
+Norge,2014,Menn,20-24 år,177203,22772,12.9
+Norge,2015,Menn,20-24 år,177320,25775,14.5
+Norge,2016,Menn,20-24 år,177512,24662,13.9
+Norge,2017,Menn,20-24 år,177127,22483,12.7
+Norge,2018,Menn,20-24 år,176769,22286,12.6
+Norge,2019,Menn,20-24 år,176430,21950,12.4
+Norge,2020,Menn,20-24 år,175106,23483,13.4
+Norge,2021,Menn,20-24 år,173623,19320,11.1
+Norge,2022,Menn,20-24 år,171915,18940,11
+Norge,2023,Menn,20-24 år,171889,19556,11.4
+Norge,2024,Menn,20-24 år,171607,19527,11.4
+Norge,2025,Menn,20-24 år,172322,20965,12.2
+Norge,2008,Menn,25-29 år,153457,16021,10.4
+Norge,2009,Menn,25-29 år,155293,19139,12.3
+Norge,2010,Menn,25-29 år,158582,20181,12.7
+Norge,2011,Menn,25-29 år,164011,20120,12.3
+Norge,2012,Menn,25-29 år,168725,20891,12.4
+Norge,2013,Menn,25-29 år,173713,21979,12.7
+Norge,2014,Menn,25-29 år,179287,23006,12.8
+Norge,2015,Menn,25-29 år,184362,27100,14.7
+Norge,2016,Menn,25-29 år,186992,26338,14.1
+Norge,2017,Menn,25-29 år,189686,24738,13
+Norge,2018,Menn,25-29 år,190044,24247,12.8
+Norge,2019,Menn,25-29 år,189837,24242,12.8
+Norge,2020,Menn,25-29 år,188563,27157,14.4
+Norge,2021,Menn,25-29 år,188202,23008,12.2
+Norge,2022,Menn,25-29 år,188611,22170,11.8
+Norge,2023,Menn,25-29 år,189337,23272,12.3
+Norge,2024,Menn,25-29 år,189481,23969,12.6
+Norge,2025,Menn,25-29 år,188382,24553,13

@@ -2,7 +2,7 @@
 format: 
   dashboard:
     orientation: columns
-    theme: yeti
+    theme: [cosmo, usn.scss]
 ---
 
 ![](neet_2024_highres.png)

@@ -1,6 +1,9 @@
 project:
   type: website
 
+# Norsk tekst i menyer og bokser
+lang: nb
+
 website:
   title: "SOBRU"
   announcement:    
@@ -20,8 +23,6 @@ website:
         text: NEET i vår region
       - href: ny_dashboard.qmd
         text: Kart
-      - href: shiny.qmd
-        text: Interaktivt kart med shiny
       - href: info2.qmd
         text: Utvikling over tid
       - href: sankey.qmd
@@ -35,9 +36,7 @@ website:
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: [cosmo, usn.scss]
     css: styles.css
     toc: true
 

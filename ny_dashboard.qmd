@@ -1,244 +1,129 @@
 ---
-title: "Kart med andel NEET i 2024 blant 15-29 åringer"
-author: Lars Bauger 
-format: 
+title: "Unge utenfor arbeid og utdanning (NEET) i Buskerud, Vestfold og Telemark"
+author: Lars Bauger
+format:
   dashboard:
-    orientation: columns
-    theme: yeti
+    theme: [cosmo, usn.scss]
+execute:
+  echo: false
+  message: false
+  warning: false
 ---
 
-```{r, loading packages}
-#| message: false
-#| include: false
+```{r}
+#| label: data
+# Tallene hentes fra SSB med data/hent_ssb_tall.R, som kjøres én gang i året.
 library(tidyverse)
-library(httr2)
 library(sf)
 library(leaflet)
-library(gt)
-Sys.setlocale(locale = 'no_NB.utf8')
-```
+library(htmltools)
+source(here::here("farger.R"))
 
-```{r, laste data}
-# få data inn
-# Loading libraries
-library(tidyverse)
-
-sobru_reg <- read_rds("data/kart_sobru_reg")
-df_inn <- read_rds(here::here("data/innvandring_neet")) |> 
-  mutate(tid =as.integer(tid),
-         neet_andel = round(neet_andel,1))
-
-df_desc_sf <- st_as_sf(sobru_reg, sf_column_name = "geometry")
-
-
-# Kombinere datasett
-
-df_desc_sf_midlertidig <- df_desc_sf |> 
-  filter(alder == "15-29 år",
-         kjonn == "Begge kjønn") |> 
-  select(!c("tot", "NEET", "alder", "fylkesnavn"))
-df_kombinert <- df_desc_sf_midlertidig |>
-  left_join(df_inn, by = c("region", "tid"))
-
-
-```
-
-```{r, lage kart hele kommunen}
-#lage kartet
-# Konverter til et romlig objekt
-library(mapview)
-library(leafpop)
-library(leaflet)
-
-df_desc_sf_2024 <-  df_desc_sf|> 
-  filter(tid == 2024,
-         kjonn == "Begge kjønn",
-         alder == "15-29 år") |> 
-  mutate(neet_andel = round(neet_andel,1))
-
-coords <- st_coordinates(df_desc_sf$geometry)
-lng <- mean(coords[,1])
-lat <- mean(coords[,2])
-
-#lage riktig popup info
-labels <- sprintf(
-  "<div style='font-size:13px;'>
-  <strong>%s</strong><br/>
-  %g%% NEET<br/>
-  Total populasjon: %s<br/>
-  Antall NEET: %s<br/>
-  Fylke: %s",
-  df_desc_sf_2024$region, 
-  df_desc_sf_2024$neet_andel,
-  df_desc_sf_2024$tot,
-  df_desc_sf_2024$NEET,
-  df_desc_sf_2024$fylkesnavn) |>  
-  lapply(htmltools::HTML)
-
-#definere fargepalett
-# Reverse palette
-library(RColorBrewer)
-
-pal_vec <- rev(brewer.pal(11, "RdYlGn"))
-# Fixed breaks
-brudd <- c(0, 5, 7.5, 10, 12.5, 15, 20, Inf)
-
-
-pal <- colorNumeric(
-  palette = pal_vec,
-  domain = df_desc_sf_2024$neet_andel)
-
-pal_bin <- colorBin(
-  palette = pal_vec,
-  domain = df_desc_sf_2024$neet_andel,
-  bins = brudd)
-
-
-tvb_kart_neet_kontinuerlig <- leaflet(df_desc_sf_2024) |> 
-  addTiles() |> 
-  setView(lng, lat, zoom = 7) |> 
-  addPolygons(fillColor = ~pal(neet_andel),
-              stroke = TRUE, 
-              fillOpacity = 0.7,
-              opacity = 0.2,
-              color = "white",
-              label = labels,
-              dashArray = "3",
-              highlight = highlightOptions(weight = 5,
-                                           color = "#666", 
-                                           bringToFront = TRUE)) |> 
-  addLegend("bottomright", pal = pal, 
-            values = ~neet_andel, title = "Andel NEET 15-29 år i 2024",
-            opacity = 0.7)
-
-tvb_kart_neet_kategorisk <- leaflet(df_desc_sf_2024) |> 
-  addTiles() |> 
-  setView(lng, lat, zoom = 7) |> 
-  addPolygons(fillColor = ~pal_bin(neet_andel),
-              stroke = TRUE, 
-              fillOpacity = 0.7,
-              opacity = 0.2,
-              color = "white",
-              label = labels,
-              dashArray = "3",
-              highlight = highlightOptions(weight = 5,
-                                           color = "#666", 
-                                           bringToFront = TRUE)) |> 
-  addLegend("bottomright", pal = pal_bin, 
-            values = ~neet_andel, title = "Andel NEET 15-29 år i 2024",
-            opacity = 0.7)
-
-```
-
-## column {.tabset}
-
-```{r}
-#| title: Kart 1, Andel NEET blant 15-29 år (hele populasjonen) - Kontinuerlig fargeskala (relativ til min–maks)
-tvb_kart_neet_kontinuerlig
+neet <- read_csv(here::here("data/neet_kommuner.csv"), col_types = cols(kommunenr = "c"))
+grenser <- read_rds(here::here("data/kart_grenser.rds"))
+siste_aar <- max(neet$aar)
 ```
 
 ```{r}
-#| title: Kart 2, Andel NEET blant 15-29 år (hele populasjonen) - Trinnvis fargeskala (intervaller)
-tvb_kart_neet_kategorisk
+#| label: farger og tekst
+# Samme fargeskala for alle år og grupper, så kartene kan sammenlignes.
+brudd <- c(0, 5, 7.5, 10, 12.5, 15, 20, 25, 30, Inf)
+merker <- c("Under 5 %", "5–7,4 %", "7,5–9,9 %", "10–12,4 %",
+            "12,5–14,9 %", "15–19,9 %", "20–24,9 %", "25–29,9 %",
+            "30 % eller mer")
+farger <- usn_lilla_skala(9)
+
+# Norsk tallformat: 19 095 og 11,9
+norsk <- function(x, desimaler = 0) {
+  formatC(x, format = "f", digits = desimaler, big.mark = " ", decimal.mark = ",")
+}
+
+kartdata <- neet |>
+  mutate(
+    valg = paste(gruppe, kjonn, alder, aar, sep = "|"),
+    farge = farger[findInterval(neet_andel, brudd)],
+    tekst = paste0(
+      "<strong>", kommune, "</strong> (", aar, ")<br>",
+      norsk(neet_andel, 1), " % utenfor (NEET)<br>",
+      norsk(neet), " av ", norsk(bosatte), " unge",
+      if_else(neet < 20, "<br><em>Få personer: andelen er usikker</em>", "")
+    )
+  )
+
+# Én liste per valg i menyen. Det er denne kart.js slår opp i.
+per_valg <- kartdata |>
+  select(kommunenr, farge, tekst) |>
+  split(kartdata$valg)
 ```
 
-```{r}
-#lage kartet
-# Konverter til et romlig objekt
-library(mapview)
-library(leafpop)
-library(leaflet)
-
-
-df_innv_sf_2024 <-  df_kombinert|> 
-  filter(tid == 2024,
-         innvandringskategori == "Innvandrere",
-         alder == "15-29 år") 
-
-coords_inn <- st_coordinates(df_innv_sf_2024$geometry)
-lng_inn <- mean(coords_inn[,1])
-lat_inn <- mean(coords_inn[,2])
-
-#lage riktig popup info
-labels <- sprintf(
-  "<div style='font-size:13px;'>
-  <strong>%s</strong><br/>
-  %g%% NEET<br/>
-  Total populasjon innvandrere: %s<br/>
-  Antall NEET blant innvandrere: %s<br/>
-  Fylke: %s",
-  df_innv_sf_2024$region, 
-  df_innv_sf_2024$neet_andel.y,
-  df_innv_sf_2024$tot,
-  df_innv_sf_2024$NEET,
-  df_innv_sf_2024$fylkesnavn) |>  
-  lapply(htmltools::HTML)
-
-#definere fargepalett
-# Reverse palette
-library(RColorBrewer)
-
-pal_vec <- rev(brewer.pal(11, "RdYlGn"))
-# Fixed breaks
-brudd <- c(0, 5, 10, 15, 20, 25, 30, 35, Inf)
-
-
-pal_inn <- colorNumeric(
-  palette = pal_vec,
-  domain = df_innv_sf_2024$neet_andel.y)
-
-pal_bin <- colorBin(
-  palette = pal_vec,
-  domain = df_innv_sf_2024$neet_andel.y,
-  bins = brudd)
-
-
-tvb_kart_neet_innvand_bin <- leaflet(df_innv_sf_2024) |> 
-  addTiles() |> 
-  setView(lng, lat, zoom = 7) |> 
-  addPolygons(fillColor = ~pal_bin(neet_andel.y),
-              stroke = TRUE, 
-              fillOpacity = 0.7,
-              opacity = 0.2,
-              color = "white",
-              label = labels,
-              dashArray = "3",
-              highlight = highlightOptions(weight = 5,
-                                           color = "#666", 
-                                           bringToFront = TRUE)) |> 
-  addLegend("bottomright", pal = pal_bin, 
-            values = ~neet_andel.y, title = "Andel Neet 15-29 i 2024<br/> blant innvandringsbefolkningen",
-            opacity = 0.7)
-
-tvb_kart_neet_innvand_continious <- leaflet(df_innv_sf_2024) |> 
-  addTiles() |> 
-  setView(lng, lat, zoom = 7) |> 
-  addPolygons(fillColor = ~pal_inn(neet_andel.y),
-              stroke = TRUE, 
-              fillOpacity = 0.7,
-              opacity = 0.2,
-              color = "white",
-              label = labels,
-              dashArray = "3",
-              highlight = highlightOptions(weight = 5,
-                                           color = "#666", 
-                                           bringToFront = TRUE)) |> 
-  addLegend("bottomright", pal = pal_inn, 
-            values = ~neet_andel.y, title = "Andel NEET 15-29 år i 2024<br/> blant innvandringsbefolkningen",
-            opacity = 0.7)
-
-
-
+```{css}
+/* Mindre tegnforklaring på mobil, så den ikke dekker kartet */
+@media (max-width: 600px) {
+  .leaflet .legend { font-size: 10px; line-height: 14px; }
+  .leaflet .legend i { height: 14px; width: 12px; }
+}
 ```
 
-## column {.tabset}
+##  {.sidebar}
 
 ```{r}
-#| title: Kart 1, Andel NEET blant 15-29 år i innvandringsbefolkningen - Kontinuerlig fargeskala (relativ til min–maks)
-tvb_kart_neet_innvand_continious
+#| label: meny
+# Lager en nedtrekksmeny med verdiene som finnes i dataene
+meny <- function(id, navn, verdier, valgt) {
+  div(
+    class = "mb-3",
+    tags$label(navn, `for` = id, class = "form-label"),
+    tags$select(
+      id = id, class = "form-select",
+      lapply(verdier, \(v) tags$option(v, value = v, selected = if (v == valgt) NA))
+    )
+  )
+}
+
+tagList(
+  div(
+    class = "mb-3",
+    tags$label("År: ", tags$strong(id = "aar_tekst", siste_aar), `for` = "aar", class = "form-label"),
+    tags$input(id = "aar", type = "range", class = "form-range",
+               min = min(neet$aar), max = siste_aar, value = siste_aar, step = 1),
+    tags$button("Spill av", id = "spill", type = "button", class = "btn btn-sm btn-outline-primary")
+  ),
+  meny("gruppe", "Gruppe", unique(neet$gruppe), "Alle"),
+  meny("kjonn", "Kjønn", unique(neet$kjonn), "Begge kjønn"),
+  meny("alder", "Alder", c("15-29 år", "15-19 år", "20-24 år", "25-29 år"), "15-29 år")
+)
 ```
 
+Pek på en kommune for å se tallene.
+
+[NEET er unge som verken er i arbeid, utdanning eller arbeidsmarkedstiltak. Tall for innvandrere finnes bare for 15–29 år samlet. Kommunene følger dagens grenser i alle år. Tallene for `r siste_aar` er foreløpige. SSB runder av når det er én eller to personer, så tall for små grupper er usikre.]{.small}
+
+[**Ål i 2025:** Andelen økte fra 8,3 til 25,1&nbsp;% på ett år. Nesten hele økningen er blant innvandrere, og kommunen har hatt et asylmottak.]{.small}
+
+[Kilde: SSB, tabell [13556](https://www.ssb.no/statbank/table/13556) og [13563](https://www.ssb.no/statbank/table/13563).]{.small}
+
+## Column
+
 ```{r}
-#| title: Kart 2, Andel NEET blant 15-29 år i innvandringsbefolkningen - Trinnvis fargeskala (intervaller)
-tvb_kart_neet_innvand_bin
+#| label: kart
+fylkesgrenser <- grenser |>
+  group_by(fylke) |>
+  summarise()
+
+# Kartet tegnes én gang. kart.js fyller inn farge og tekst for det som er valgt.
+leaflet(grenser) |>
+  addTiles(
+    "https://cache.kartverket.no/v1/wmts/1.0.0/topograatone/default/webmercator/{z}/{y}/{x}.png",
+    attribution = "© Kartverket"
+  ) |>
+  addPolygons(
+    layerId = ~kommunenr, label = ~kommune,
+    color = "white", weight = 1, opacity = 1, fillOpacity = 0.8,
+    highlightOptions = highlightOptions(color = "#333333", weight = 3, bringToFront = TRUE)
+  ) |>
+  addPolylines(data = fylkesgrenser, color = "#333333", weight = 1.5, opacity = 1,
+               options = pathOptions(interactive = FALSE)) |>
+  addLegend("bottomright", colors = farger, labels = merker,
+            title = "Andel utenfor (NEET)", opacity = 0.8) |>
+  htmlwidgets::onRender(read_file(here::here("kart.js")), data = per_valg)
 ```

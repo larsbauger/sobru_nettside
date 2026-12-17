@@ -2,10 +2,19 @@
 title: "Konferansebidrag"
 ---
 
+## Muntlig presentasjon – Bilbao 2026
+
+**Title: Short- and long-term NEET in young adulthood: Evidence from Norwegian registry data**\
+**The 19th European Public Health Conference**, Bilbao, Spain, 11 – 13 November 2026
+
+Lars Bauger, Karianne Nyheim Stray og Susanne Hagen. Sammendraget er publisert i *European Journal of Public Health*: <https://doi.org/10.1093/eurpub/ckag169.371>
+
 ## Muntlig presentasjon – Helsinki 2025
 
 **Title: Loneliness in Young Adults: The Role of NEET Status and Social Determinants in Norway**\
 **The 18th European Public Health Conference**, Helsinki, Finland, 11 – 14 November 2025
+
+Lars Bauger og Susanne Hagen. Sammendraget er publisert i *European Journal of Public Health*: <https://doi.org/10.1093/eurpub/ckaf161.548>
 
 ```{=html}
 <iframe src="doc/oral_helsinki.pdf" width="100%" height="800px"></iframe>
@@ -19,3 +28,12 @@ title: "Konferansebidrag"
 ```{=html}
 <iframe src="doc/poster_harstad.pdf" width="100%" height="800px"></iframe>
 ```
+
+## Flere foredrag fra SOBRU
+
+- **Ungt utenforskap: nye løsninger som gir tilhørighet.** Vibeke Krane. [Arendalsuka](https://www.arendalsuka.no/program/ungt-utenforskap-nye-losninger-som-gir-tilhorighet), Arendal, august 2026
+- **Designing Collaborative Research for Mattering: Understanding the conditions for meaningful involvement.** Mona Sommer, Terese Wilhelmsen, ungdomspanelet i SOBRU og Vibeke Krane. Arctic Youth International Research Conference, Tromsø, juni 2026
+- **From participation to partners: Youth collaboration in mental health research.** Vibeke Krane og Mona Sommer. Arctic Youth International Research Conference, Tromsø, juni 2026
+- **From Recipients to Co-producers.** Vibeke Krane. European Social Services Conference, Valletta, mai 2026
+- **Youth participation in research: insights from the SOBRU Study.** Terese Wilhelmsen, Vibeke Krane og Mona Sommer. RC33 Logic and Methodology in Sociology, Napoli, september 2025
+- **Ethical conundrums in participation research when engaging youth with lived experiences of social exclusion.** Terese Wilhelmsen, Mona Sommer, Erwan Stephane Beaudoin, Sebastian Eugen Uppstrøm og Vibeke Krane. Collaborative explorations in Nordic Childhood Studies, Trondheim, august 2025
