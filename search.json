@@ -1,52 +1,80 @@
 [
   {
-    "objectID": "ressurser.html",
-    "href": "ressurser.html",
-    "title": "Ressurser",
-    "section": "",
-    "text": "Tre episoder av Sosialpodden ved Universitetet i Sørøst-Norge er relevante for SOBRU-prosjektets temaer.\n\n\n30. oktober 2025\nHvordan oppleves utenforskap, og hvor kan man finne tilhørighet? Erwan og Marie fra ungdomspanelet i SOBRU deltar sammen med forskere Vibeke og Knut Tore fra USN.\n\n\n\n\n25. september 2025\nFrivillighet handler om fellesskap, deltakelse og identitet. Episoden utforsker hva som motiverer folk til å engasjere seg, og hvem som får – og ikke får – plass i frivilligheten.\n\n\n\n\n25. september 2025\nGolf som arena for mestring og sosial inkludering – det er utgangspunktet for prosjektet «Et slag av gangen». Episoden handler om frivillighet, engasjement og møtet med mennesker i sårbare livssituasjoner."
-  },
-  {
-    "objectID": "ressurser.html#podkast",
-    "href": "ressurser.html#podkast",
-    "title": "Ressurser",
-    "section": "",
-    "text": "Tre episoder av Sosialpodden ved Universitetet i Sørøst-Norge er relevante for SOBRU-prosjektets temaer.\n\n\n30. oktober 2025\nHvordan oppleves utenforskap, og hvor kan man finne tilhørighet? Erwan og Marie fra ungdomspanelet i SOBRU deltar sammen med forskere Vibeke og Knut Tore fra USN.\n\n\n\n\n25. september 2025\nFrivillighet handler om fellesskap, deltakelse og identitet. Episoden utforsker hva som motiverer folk til å engasjere seg, og hvem som får – og ikke får – plass i frivilligheten.\n\n\n\n\n25. september 2025\nGolf som arena for mestring og sosial inkludering – det er utgangspunktet for prosjektet «Et slag av gangen». Episoden handler om frivillighet, engasjement og møtet med mennesker i sårbare livssituasjoner."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Sosial bærekraft og redusert utenforsskap (SOBRU)",
+    "title": "Sosial bærekraft og redusert utenforskap (SOBRU)",
     "section": "",
-    "text": "Dette er en nettside som utvikles for å finne gode måter å formidle arbeidet som gjøres i de forskjellige arbeidspakkene. Man kan navigere til de forskjellige sidene med informasjon ved å trykke på fanene på toppen av siden. Foreløpig er det informasjon og resultater fra arbeidspakke 1 som er her, men dette kan utvikle seg over tid.\n\n\nEn oversikt over hvor mange som kategoriseres som NEET i vår region fordelt på fylkene og kommuner kan man finne på fanen over som heter NEET i vår region. For å illustrere forskjeller og likheter mellom kommunene så har vi også illustrert dette i flere forskjellige kart. Under fanen Kart vil man få opp to forskjellige kart som illustrerer andel NEET blant alle unge (15-29 år) og andel NEET blant personer med innvandringsbakgrunn. Under fanen Interaktivt kart med shiny vil det også være mulig å filtrere dataene på kommune, kjønn og alder. Vi har også laget en illustrasjon over hvordan andelen NEET har utviklet seg i perioden 2008-2024, og denne figuren finnes under fanen Utvikling over tid. En del av prosjektet vil også gjøre dypdykk i enkelte fødselsår og følge de over en lengre periode, for å identifisere hvor mange som er langvarig NEET og hvor mange som kommer seg ut av den kategorien. Noen tidlige funn og illustrasjoner av dette arbeidet kan finnes under fanen Flytskjema. Resultater fra prosjektet presenteres også på forskjellige konferanser nasjonalt og Internasjonalt. Presentasjoner fra slike konferanser finner du under fanen konferansebidrag.\n\n\n\nI dette arbeidet benyttes statistikk fra Statistisk Sentralbyrå (SSB) med tabell 13556 (SSB 2025a) og tabell 135563 (SSB 2025b) som sentrale datakilder. Her har vi benyttet SSB sin api-løsning PxWebApi (Langsrud et al. 2025) og statistikkprogrammet R (R Core Team 2023).\nMer informasjon om prosjektet i sin helhet kan man finne på SOBRU sin USN side."
+    "text": "Dette er en nettside som utvikles for å finne gode måter å formidle arbeidet som gjøres i de forskjellige arbeidspakkene. Man kan navigere til de forskjellige sidene med informasjon ved å trykke på fanene på toppen av siden. Foreløpig er det informasjon og resultater fra arbeidspakke 1 som er her, men dette kan utvikle seg over tid.\n\n\nVideoen (1:32) forklarer hvem som regnes som NEET i registertallene. Tallene i videoen er fra 2025 og er foreløpige.\n\n\n\n\nEn oversikt over hvor mange som kategoriseres som NEET i vår region fordelt på fylkene og kommuner kan man finne på fanen over som heter NEET i vår region. For å illustrere forskjeller og likheter mellom kommunene så har vi også illustrert dette i flere forskjellige kart. Under fanen Kart vil man få opp et interaktivt kart over andel NEET i kommunene, hvor man kan velge år, kjønn, alder og om man vil se alle unge eller innvandrere. Vi har også laget en illustrasjon over hvordan andelen NEET har utviklet seg i perioden 2008–2025, og denne figuren finnes under fanen Utvikling over tid. En del av prosjektet vil også gjøre dypdykk i enkelte fødselsår og følge de over en lengre periode, for å identifisere hvor mange som er langvarig NEET og hvor mange som kommer seg ut av den kategorien. Noen tidlige funn og illustrasjoner av dette arbeidet kan finnes under fanen Flytskjema. Resultater fra prosjektet presenteres også på forskjellige konferanser nasjonalt og Internasjonalt. Presentasjoner fra slike konferanser finner du under fanen konferansebidrag.\n\n\n\nI dette arbeidet benyttes statistikk fra Statistisk Sentralbyrå (SSB) med tabell 13556 (SSB 2025a) og tabell 13563 (SSB 2025b) som sentrale datakilder. Her har vi benyttet SSB sin api-løsning PxWebApi (Langsrud mfl. 2025) og statistikkprogrammet R (R Core Team 2023).\nMer informasjon om prosjektet i sin helhet kan man finne på SOBRU sin USN side."
+  },
+  {
+    "objectID": "index.html#hvem-er-neet",
+    "href": "index.html#hvem-er-neet",
+    "title": "Sosial bærekraft og redusert utenforskap (SOBRU)",
+    "section": "",
+    "text": "Videoen (1:32) forklarer hvem som regnes som NEET i registertallene. Tallene i videoen er fra 2025 og er foreløpige."
   },
   {
     "objectID": "index.html#beskrivelse-av-innhold-på-siden",
     "href": "index.html#beskrivelse-av-innhold-på-siden",
-    "title": "Sosial bærekraft og redusert utenforsskap (SOBRU)",
+    "title": "Sosial bærekraft og redusert utenforskap (SOBRU)",
     "section": "",
-    "text": "En oversikt over hvor mange som kategoriseres som NEET i vår region fordelt på fylkene og kommuner kan man finne på fanen over som heter NEET i vår region. For å illustrere forskjeller og likheter mellom kommunene så har vi også illustrert dette i flere forskjellige kart. Under fanen Kart vil man få opp to forskjellige kart som illustrerer andel NEET blant alle unge (15-29 år) og andel NEET blant personer med innvandringsbakgrunn. Under fanen Interaktivt kart med shiny vil det også være mulig å filtrere dataene på kommune, kjønn og alder. Vi har også laget en illustrasjon over hvordan andelen NEET har utviklet seg i perioden 2008-2024, og denne figuren finnes under fanen Utvikling over tid. En del av prosjektet vil også gjøre dypdykk i enkelte fødselsår og følge de over en lengre periode, for å identifisere hvor mange som er langvarig NEET og hvor mange som kommer seg ut av den kategorien. Noen tidlige funn og illustrasjoner av dette arbeidet kan finnes under fanen Flytskjema. Resultater fra prosjektet presenteres også på forskjellige konferanser nasjonalt og Internasjonalt. Presentasjoner fra slike konferanser finner du under fanen konferansebidrag."
+    "text": "En oversikt over hvor mange som kategoriseres som NEET i vår region fordelt på fylkene og kommuner kan man finne på fanen over som heter NEET i vår region. For å illustrere forskjeller og likheter mellom kommunene så har vi også illustrert dette i flere forskjellige kart. Under fanen Kart vil man få opp et interaktivt kart over andel NEET i kommunene, hvor man kan velge år, kjønn, alder og om man vil se alle unge eller innvandrere. Vi har også laget en illustrasjon over hvordan andelen NEET har utviklet seg i perioden 2008–2025, og denne figuren finnes under fanen Utvikling over tid. En del av prosjektet vil også gjøre dypdykk i enkelte fødselsår og følge de over en lengre periode, for å identifisere hvor mange som er langvarig NEET og hvor mange som kommer seg ut av den kategorien. Noen tidlige funn og illustrasjoner av dette arbeidet kan finnes under fanen Flytskjema. Resultater fra prosjektet presenteres også på forskjellige konferanser nasjonalt og Internasjonalt. Presentasjoner fra slike konferanser finner du under fanen konferansebidrag."
   },
   {
     "objectID": "index.html#datakilder",
     "href": "index.html#datakilder",
-    "title": "Sosial bærekraft og redusert utenforsskap (SOBRU)",
+    "title": "Sosial bærekraft og redusert utenforskap (SOBRU)",
     "section": "",
-    "text": "I dette arbeidet benyttes statistikk fra Statistisk Sentralbyrå (SSB) med tabell 13556 (SSB 2025a) og tabell 135563 (SSB 2025b) som sentrale datakilder. Her har vi benyttet SSB sin api-løsning PxWebApi (Langsrud et al. 2025) og statistikkprogrammet R (R Core Team 2023).\nMer informasjon om prosjektet i sin helhet kan man finne på SOBRU sin USN side."
+    "text": "I dette arbeidet benyttes statistikk fra Statistisk Sentralbyrå (SSB) med tabell 13556 (SSB 2025a) og tabell 13563 (SSB 2025b) som sentrale datakilder. Her har vi benyttet SSB sin api-løsning PxWebApi (Langsrud mfl. 2025) og statistikkprogrammet R (R Core Team 2023).\nMer informasjon om prosjektet i sin helhet kan man finne på SOBRU sin USN side."
+  },
+  {
+    "objectID": "europa_neet.html",
+    "href": "europa_neet.html",
+    "title": "NEET i Europa",
+    "section": "",
+    "text": "NEET er unge som verken er i arbeid, utdanning eller opplæring. Her sammenligner vi Norge med noen andre europeiske land.\nTallene kommer fra Eurostat og bygger på arbeidskraftundersøkelsen, som er en spørreundersøkelse. Resten av nettsiden bruker registertall fra SSB, som omfatter alle bosatte. Derfor er ikke nivåene direkte sammenlignbare, men Eurostat-tallene egner seg til å sammenligne land og følge utviklingen."
+  },
+  {
+    "objectID": "europa_neet.html#langsiktig-utvikling",
+    "href": "europa_neet.html#langsiktig-utvikling",
+    "title": "NEET i Europa",
+    "section": "Langsiktig utvikling",
+    "text": "Langsiktig utvikling\nNorge har ligget under EU-snittet i hele perioden. I 2025 var andelen 7,0 % i Norge og 11,0 % i EU. Nederland lå lavest av landene i figuren, med 5,3 %. Italia lå over 20 % gjennom hele 2010-tallet, men var nede i 13,3 % i 2025. Finland har nærmet seg EU-snittet og lå så vidt over i 2025.\n\n\n\n\n\n\nHold musepekeren over linjene for å se eksakte verdier."
+  },
+  {
+    "objectID": "europa_neet.html#siste-tall-rangering",
+    "href": "europa_neet.html#siste-tall-rangering",
+    "title": "NEET i Europa",
+    "section": "Siste tall: rangering",
+    "text": "Siste tall: rangering\nTabellen under viser NEET-andelen for de utvalgte landene i 2025, rangert fra lavest til høyest.\n\n\n\n\n\n\n\n\nLand\nNEET-andel 2025 (%)\n\n\n\n\nNederland\n5,3\n\n\nSverige\n5,9\n\n\nNorge\n7,0\n\n\nDanmark\n8,9\n\n\nEU27\n11,0\n\n\nFinland\n11,2\n\n\nSpania\n11,5\n\n\nItalia\n13,3\n\n\n\nKilde: Eurostat (edat_lfse_20), alder 15–29 år"
+  },
+  {
+    "objectID": "europa_neet.html#hva-skjedde-under-krisene",
+    "href": "europa_neet.html#hva-skjedde-under-krisene",
+    "title": "NEET i Europa",
+    "section": "Hva skjedde under krisene?",
+    "text": "Hva skjedde under krisene?\nEtter finanskrisen økte andelen mest i Spania, fra 12,8 % i 2007 til 22,5 % i 2013. I Norge gikk den fra 5,2 % i 2008 til 6,7 % i 2010, og den har holdt seg mellom 6 og 7,5 % siden. Under koronapandemien steg andelen i de fleste landene i figuren, men i EU samlet var den under 2019-nivået igjen i 2022.\n\n\n\n\n\n\n\nNoteOm tallene\n\n\n\nTallene hentes automatisk fra Eurostat og oppdateres hver gang siden bygges. Tabell: edat_lfse_20."
   },
   {
     "objectID": "konferanse.html",
     "href": "konferanse.html",
     "title": "Konferansebidrag",
     "section": "",
-    "text": "Title: Loneliness in Young Adults: The Role of NEET Status and Social Determinants in Norway\nThe 18th European Public Health Conference, Helsinki, Finland, 11 – 14 November 2025"
+    "text": "Title: Short- and long-term NEET in young adulthood: Evidence from Norwegian registry data\nThe 19th European Public Health Conference, Bilbao, Spain, 11 – 13 November 2026\nLars Bauger, Karianne Nyheim Stray og Susanne Hagen. Sammendraget er publisert i European Journal of Public Health: https://doi.org/10.1093/eurpub/ckag169.371"
+  },
+  {
+    "objectID": "konferanse.html#muntlig-presentasjon-bilbao-2026",
+    "href": "konferanse.html#muntlig-presentasjon-bilbao-2026",
+    "title": "Konferansebidrag",
+    "section": "",
+    "text": "Title: Short- and long-term NEET in young adulthood: Evidence from Norwegian registry data\nThe 19th European Public Health Conference, Bilbao, Spain, 11 – 13 November 2026\nLars Bauger, Karianne Nyheim Stray og Susanne Hagen. Sammendraget er publisert i European Journal of Public Health: https://doi.org/10.1093/eurpub/ckag169.371"
   },
   {
     "objectID": "konferanse.html#muntlig-presentasjon-helsinki-2025",
     "href": "konferanse.html#muntlig-presentasjon-helsinki-2025",
     "title": "Konferansebidrag",
-    "section": "",
-    "text": "Title: Loneliness in Young Adults: The Role of NEET Status and Social Determinants in Norway\nThe 18th European Public Health Conference, Helsinki, Finland, 11 – 14 November 2025"
+    "section": "Muntlig presentasjon – Helsinki 2025",
+    "text": "Muntlig presentasjon – Helsinki 2025\nTitle: Loneliness in Young Adults: The Role of NEET Status and Social Determinants in Norway\nThe 18th European Public Health Conference, Helsinki, Finland, 11 – 14 November 2025\nLars Bauger og Susanne Hagen. Sammendraget er publisert i European Journal of Public Health: https://doi.org/10.1093/eurpub/ckaf161.548"
   },
   {
     "objectID": "konferanse.html#poster-harstad-2026",
@@ -56,32 +84,25 @@
     "text": "Poster – Harstad 2026\nTitle: Pathways Out of NEET: Profiling Young Adults Using Registry Data\nThe 11th Nordic Health Promotion Research Conference, Harstad, Norway 10.06.2026-12.06.2026"
   },
   {
-    "objectID": "europa_neet.html",
-    "href": "europa_neet.html",
-    "title": "NEET i Europa",
+    "objectID": "konferanse.html#flere-foredrag-fra-sobru",
+    "href": "konferanse.html#flere-foredrag-fra-sobru",
+    "title": "Konferansebidrag",
+    "section": "Flere foredrag fra SOBRU",
+    "text": "Flere foredrag fra SOBRU\n\nUngt utenforskap: nye løsninger som gir tilhørighet. Vibeke Krane. Arendalsuka, Arendal, august 2026\nDesigning Collaborative Research for Mattering: Understanding the conditions for meaningful involvement. Mona Sommer, Terese Wilhelmsen, ungdomspanelet i SOBRU og Vibeke Krane. Arctic Youth International Research Conference, Tromsø, juni 2026\nFrom participation to partners: Youth collaboration in mental health research. Vibeke Krane og Mona Sommer. Arctic Youth International Research Conference, Tromsø, juni 2026\nFrom Recipients to Co-producers. Vibeke Krane. European Social Services Conference, Valletta, mai 2026\nYouth participation in research: insights from the SOBRU Study. Terese Wilhelmsen, Vibeke Krane og Mona Sommer. RC33 Logic and Methodology in Sociology, Napoli, september 2025\nEthical conundrums in participation research when engaging youth with lived experiences of social exclusion. Terese Wilhelmsen, Mona Sommer, Erwan Stephane Beaudoin, Sebastian Eugen Uppstrøm og Vibeke Krane. Collaborative explorations in Nordic Childhood Studies, Trondheim, august 2025"
+  },
+  {
+    "objectID": "sankey.html",
+    "href": "sankey.html",
+    "title": "Utvikling over tid - begynnende analyse av registerdata",
     "section": "",
-    "text": "Unge som verken er i utdanning, arbeid eller opplæring (NEET) er et begrep som brukes på tvers av landegrenser for å beskrive og måle utenforskap blant unge. Mange europeiske land følger utviklingen tett, og internasjonal sammenligning gir verdifull kontekst for å forstå hvor Norge står.\nFor slike sammenligninger benyttes gjerne Eurostat, som samler harmoniserte tall fra alle EU- og EØS-land basert på Arbeidskraftundersøkelsen (AKU), som er en månedlig spørreundersøkelse som publiseres som kvartalsvise gjennomsnitt. Det er verdt å merke seg at AKU-baserte tall avviker noe fra SSBs registerbaserte NEET-tall, som dekker hele befolkningen. SOBRU-prosjektets egne analyser benytter registerdata og er ikke direkte sammenlignbare med tallene vist her. Til tross for dette er Eurostat-tallene godt egnet for å belyse trender og forskjeller mellom land over tid.\nFigurene under viser hvordan NEET-andelen har utviklet seg i Norge og utvalgte europeiske land siden 2005. Tallene reflekterer store hendelser som finanskrisen i 2008–2009 og koronapandemien i 2020–2021, men avdekker også dype strukturelle forskjeller mellom land."
+    "text": "Her har vi tatt utgangspunkt i personer fra Buskerud, Vestfold og Telemark som var mellom 21 og 25 år i 2018 og fulgt deres innenfor/utenfor status i henhold til NEET klassifiseringen. Dataene som benyttes her kommer fra microdata.no som er en tjeneste som gir tilgang til registerdata uten å søke til forskningsinstitusjoner. Microdata gir tilgang til et bredt utvalg av registerdata. For å beregne NEET status eller innenfor/utenforsskap har vi benyttet flere registerdata i kombinasjon. I dette arbeidet av Jon Olav Sliper (Unge trøndere utenfor arbeid, utdanning og arbeidsmarkedstiltak i 2023 | Trøndelag i tall, u.å.; JOSliper, u.å.) sitt arbeid i Trøndelag fylkeskommune vært sentralt .\nBasert på dette og manualen som finnes på microdata.no beregnet vi hvert år hvorvidt de har en tilknytning til arbeidslivet/utdanning/arbeidsmarkedstiltak. Nedenfor har vi valgt å bruke begrepet innenfor og utenfor som begrep for non-NEET og NEET. Dette er rett og slett fordi vi opplever at det fungerer bedre når vi skal snakke om bevegelse inn og ut av en slik kategorisering/klassifisering. I klassifiseringen innenfor/utenfor nedenfor, har vi kategorisert personer innenfor dersom de var tilknyttet en eller flere av disse kategoriene i det respektive året. Registervariablene som ble benyttet er beskrevet i tabbelen i tabellen under."
   },
   {
-    "objectID": "europa_neet.html#langsiktig-utvikling",
-    "href": "europa_neet.html#langsiktig-utvikling",
-    "title": "NEET i Europa",
-    "section": "Langsiktig utvikling",
-    "text": "Langsiktig utvikling\nNorge ligger konsistent blant landene med lavest NEET-andel i Europa. De nordiske landene ligger samlet godt under EU-snittet, mens Italia har opplevd vedvarende og svært høye andeler — over 20 prosent gjennom store deler av 2010-tallet.\n\n\n\n\n\n\nHold musepekeren over linjene for å se eksakte verdier."
-  },
-  {
-    "objectID": "europa_neet.html#siste-tall-rangering",
-    "href": "europa_neet.html#siste-tall-rangering",
-    "title": "NEET i Europa",
-    "section": "Siste tall: rangering",
-    "text": "Siste tall: rangering\nTabellen under viser NEET-andelen for de utvalgte landene i 2025, rangert fra lavest til høyest.\n\n\n\n\n\n\n\n\nLand\nNEET-andel 2025 (%)\n\n\n\n\nNederland\n5.3\n\n\nSverige\n5.9\n\n\nNorge\n7.0\n\n\nDanmark\n8.9\n\n\nEU27\n11.0\n\n\nFinland\n11.2\n\n\nSpania\n11.5\n\n\nItalia\n13.3\n\n\n\nKilde: Eurostat (edat_lfse_20), alder 15–29 år"
-  },
-  {
-    "objectID": "europa_neet.html#hva-forklarer-de-store-forskjellene",
-    "href": "europa_neet.html#hva-forklarer-de-store-forskjellene",
-    "title": "NEET i Europa",
-    "section": "Hva forklarer de store forskjellene?",
-    "text": "Hva forklarer de store forskjellene?\nVariasjonen i NEET-rater på tvers av Europa henger sammen med flere strukturelle faktorer. Land med sterke velferdsstater, aktive arbeidsmarkedstiltak og gode utdanningssystemer, slik som de nordiske landene og Nederland har gjennomgående lave andeler. Italia og Spania har historisk slitt med høy ungdomsledighet og svake institusjonelle sikkerhetsnettverk for unge som faller utenfor.\nFinanskrisen i 2008–2009 rammet alle land, men effekten var særlig langvarig i Sør-Europa. Norge opplevde en begrenset økning og hentet seg raskt inn igjen, mye på grunn av oljefondet og aktiv sysselsettingspolitikk. Koronapandemien i 2020 ga et nytt, kortvarig hopp i de fleste land.\n\n\n\n\n\n\n\nNote\n\n\n\nTallene hentes automatisk fra Eurostat og oppdateres hver gang siden bygges. Årstall fra edat_lfse_20, kvartalstall fra lfsi_neet_q (sesongjustert)."
+    "objectID": "sankey.html#utvikling-over-tid",
+    "href": "sankey.html#utvikling-over-tid",
+    "title": "Utvikling over tid - begynnende analyse av registerdata",
+    "section": "Utvikling over tid",
+    "text": "Utvikling over tid\nUnder er et flytdiagram (et såkalt Sankey diagram) som viser hvordan statusen utvikler seg over disse fem årene. i 2018 er det 12,4 % av de mellom 21-25 som klassifiseres som utenfor, mens dette tallet er sunket noe i 2023, hvor 11,6 % ble klassifisert som utenfor.\n\n\nUtvikling blant de som var utenfor i 2018\nNår vi lager en lignende figur for å undersøke spesifikt de som var utenfor i 2018 så ser vi at en betydelig andel av disse (47 %) blir klassifisert som innenfor i 2023. Mens ca 40 % av de er fortsatt klassifisert som utenfor i 2023.\n\n\n\nSankey diagram som følger de som var utenfor i 2018 frem til 2023."
   },
   {
     "objectID": "about.html",
@@ -91,17 +112,31 @@
     "text": "Det er Lars Bauger som har lagd sidene. Kontaktinfo: lars.bauger@usn.no"
   },
   {
-    "objectID": "sankey.html",
-    "href": "sankey.html",
-    "title": "Utvikling over tid - begynnende analyse av registerdata",
+    "objectID": "ressurser.html",
+    "href": "ressurser.html",
+    "title": "Ressurser",
     "section": "",
-    "text": "Her har vi tatt utgangspunkt i personer fra Buskerud, Vestfold og Telemark som var mellom 21 og 25 år i 2018 og fulgt deres innenfor/utenfor status i henhold til NEET klassifiseringen. Dataene som benyttes her kommer fra microdata.no som er en tjeneste som gir tilgang til registerdata uten å søke til forskningsinstitusjoner. Microdata gir tilgang til et bredt utvalg av registerdata. For å beregne NEET status eller innenfor/utenforsskap har vi benyttet flere registerdata i kombinasjon. I dette arbeidet av Jon Olav Sliper (Unge Trøndere Utenfor Arbeid, Utdanning Og Arbeidsmarkedstiltak i 2023 | Trøndelag i Tall, n.d.; JOSliper, n.d.) sitt arbeid i Trøndelag fylkeskommune vært sentralt .\nBasert på dette og manualen som finnes på microdata.no beregnet vi hvert år hvorvidt de har en tilknytning til arbeidslivet/utdanning/arbeidsmarkedstiltak. Nedenfor har vi valgt å bruke begrepet innenfor og utenfor som begrep for non-NEET og NEET. Dette er rett og slett fordi vi opplever at det fungerer bedre når vi skal snakke om bevegelse inn og ut av en slik kategorisering/klassifisering. I klassifiseringen innenfor/utenfor nedenfor, har vi kategorisert personer innenfor dersom de var tilknyttet en eller flere av disse kategoriene i det respektive året. Registervariablene som ble benyttet er beskrevet i tabbelen i tabellen under."
+    "text": "Forskere og ungdomspanelet i SOBRU har så langt publisert tre fagfellevurderte artikler. Alle er på engelsk og kan leses gratis.\n\n\nPublisert 13. juni 2026\nArtikkelen bygger på svar fra 3 933 unge mellom 18 og 29 år i en regional folkehelseundersøkelse fra 2021. Ensomheten var høyest midt i tjueårene. Unge som sto utenfor arbeid og utdanning (NEET), var mer ensomme enn andre. Unge med god sosial støtte, sterk tilhørighet til stedet de bor, god helse og en opplevelse av å bety noe for andre var mindre ensomme.\nBauger, L. og Hagen, S. (2026). Social belonging, mattering and NEET status: understanding loneliness in emerging adulthood in Norway. International Journal of Adolescence and Youth, 31(1), 2682444. https://doi.org/10.1080/02673843.2026.2682444\nVideoen (2:06) oppsummerer artikkelen:\n\n\n\n\nPublisert 10. juni 2026\nHvordan er det å være ung medforsker? Artikkelen er skrevet av forskere og medlemmer av ungdomspanelet i SOBRU sammen. De beskriver hva som skal til for at unge blir verdsatt og får bidra: trygge rammer, god tilrettelegging, betaling for arbeidet og innflytelse på forskningen.\nSommer, M., Wilhelmsen, T., Beaudoin, E. S., Halvorsen, M. L., Pedersen, S. K., Uppstrøm, S. E. og Krane, V. (2026). Feeling valued and adding value: mattering as a lens for meaningful youth involvement in collaborative research. International Journal of Adolescence and Youth, 31(1), 2686863. https://doi.org/10.1080/02673843.2026.2686863\n\n\n\nPublisert 7. mai 2026\nForskerne har analysert 19 intervjuer med unge i fem frivillige organisasjoner som tilbyr mentor, arbeidserfaring, kultur eller idrett. De unge måtte først føle seg trygge og sett. Da kunne de ta oppgaver som betød noe for andre, og etter hvert se nye muligheter i utdanning, arbeid og lokalsamfunn.\nRøsvik, K., Strimas, C. E., Langseth, T., Sælør, K. T., Sætre, H. S. og Vassend, E. L. F. (2026). Mattering and social practice: youth inclusion through nonprofit organisations. International Journal of Adolescence and Youth, 31(1), 2670398. https://doi.org/10.1080/02673843.2026.2670398"
   },
   {
-    "objectID": "sankey.html#utvikling-over-tid",
-    "href": "sankey.html#utvikling-over-tid",
-    "title": "Utvikling over tid - begynnende analyse av registerdata",
-    "section": "Utvikling over tid",
-    "text": "Utvikling over tid\nUnder er et flytdiagram (et såkalt Sankey diagram) som viser hvordan statusen utvikler seg over disse fem årene. i 2018 er det 12,4 % av de mellom 21-25 som klassifiseres som utenfor, mens dette tallet er sunket noe i 2023, hvor 11,6 % ble klassifisert som utenfor.\n\n\nUtvikling blant de som var utenfor i 2018\nNår vi lager en lignende figur for å undersøke spesifikt de som var utenfor i 2018 så ser vi at en betydelig andel av disse (47 %) blir klassifisert som innenfor i 2023. Mens ca 40 % av de er fortsatt klassifisert som utenfor i 2023.\n\n\n\nSankey diagram som følger de som var utenfor i 2018 frem til 2023."
+    "objectID": "ressurser.html#vitenskapelige-artikler",
+    "href": "ressurser.html#vitenskapelige-artikler",
+    "title": "Ressurser",
+    "section": "",
+    "text": "Forskere og ungdomspanelet i SOBRU har så langt publisert tre fagfellevurderte artikler. Alle er på engelsk og kan leses gratis.\n\n\nPublisert 13. juni 2026\nArtikkelen bygger på svar fra 3 933 unge mellom 18 og 29 år i en regional folkehelseundersøkelse fra 2021. Ensomheten var høyest midt i tjueårene. Unge som sto utenfor arbeid og utdanning (NEET), var mer ensomme enn andre. Unge med god sosial støtte, sterk tilhørighet til stedet de bor, god helse og en opplevelse av å bety noe for andre var mindre ensomme.\nBauger, L. og Hagen, S. (2026). Social belonging, mattering and NEET status: understanding loneliness in emerging adulthood in Norway. International Journal of Adolescence and Youth, 31(1), 2682444. https://doi.org/10.1080/02673843.2026.2682444\nVideoen (2:06) oppsummerer artikkelen:\n\n\n\n\nPublisert 10. juni 2026\nHvordan er det å være ung medforsker? Artikkelen er skrevet av forskere og medlemmer av ungdomspanelet i SOBRU sammen. De beskriver hva som skal til for at unge blir verdsatt og får bidra: trygge rammer, god tilrettelegging, betaling for arbeidet og innflytelse på forskningen.\nSommer, M., Wilhelmsen, T., Beaudoin, E. S., Halvorsen, M. L., Pedersen, S. K., Uppstrøm, S. E. og Krane, V. (2026). Feeling valued and adding value: mattering as a lens for meaningful youth involvement in collaborative research. International Journal of Adolescence and Youth, 31(1), 2686863. https://doi.org/10.1080/02673843.2026.2686863\n\n\n\nPublisert 7. mai 2026\nForskerne har analysert 19 intervjuer med unge i fem frivillige organisasjoner som tilbyr mentor, arbeidserfaring, kultur eller idrett. De unge måtte først føle seg trygge og sett. Da kunne de ta oppgaver som betød noe for andre, og etter hvert se nye muligheter i utdanning, arbeid og lokalsamfunn.\nRøsvik, K., Strimas, C. E., Langseth, T., Sælør, K. T., Sætre, H. S. og Vassend, E. L. F. (2026). Mattering and social practice: youth inclusion through nonprofit organisations. International Journal of Adolescence and Youth, 31(1), 2670398. https://doi.org/10.1080/02673843.2026.2670398"
+  },
+  {
+    "objectID": "ressurser.html#i-media",
+    "href": "ressurser.html#i-media",
+    "title": "Ressurser",
+    "section": "I media",
+    "text": "I media\n\nIngen spurte hvordan Marie (27) hadde det. Nå hjelper hun forskere med å forstå utenforskap\nForskning.no, 12. oktober 2026\nMarie Lien Halvorsen sitter i ungdomspanelet i SOBRU. Her forteller hun om å stå utenfor i oppveksten, og om hvorfor hun nå er medforsker. Saken er skrevet av Universitetet i Sørøst-Norge. Les saken på forskning.no\n\n\nJo lenger utenforskapet varer, desto vanskeligere blir veien tilbake\nPsykologisk.no, 26. august 2026 (krever abonnement)\nProsjektleder Vibeke Krane forteller om hvem som har høyere risiko for å havne utenfor, og hva sosiale virksomheter og frivillige organisasjoner trenger for å lykkes med inkludering. Les saken på Psykologisk.no"
+  },
+  {
+    "objectID": "ressurser.html#podkast",
+    "href": "ressurser.html#podkast",
+    "title": "Ressurser",
+    "section": "Podkast",
+    "text": "Podkast\nFire episoder av Sosialpodden ved Universitetet i Sørøst-Norge er relevante for SOBRU-prosjektets temaer.\n\nDrømme-Nav: Hva skal til for at flere unge kommer i jobb?\n25. november 2026\nHva trenger unge fra Nav, skolen og arbeidsgiverne for å komme i jobb, og hvem følger dem opp når de har fått den? Marie og Erwan fra ungdomspanelet i SOBRU er blant gjestene.\n\n\n\nHvor kan man finne tilhørighet når man opplever utenforskap?\n30. oktober 2025\nHvordan oppleves utenforskap, og hvor kan man finne tilhørighet? Erwan og Marie fra ungdomspanelet i SOBRU deltar sammen med forskere Vibeke og Knut Tore fra USN.\n\n\n\nFrivillighet er mer enn dugnad og kaffekoking\n25. september 2025\nFrivillighet handler om fellesskap, deltakelse og identitet. Episoden utforsker hva som motiverer folk til å engasjere seg, og hvem som får – og ikke får – plass i frivilligheten.\n\n\n\nEt slag av gangen – når golf blir sosialt arbeid\n25. september 2025\nGolf som arena for mestring og sosial inkludering – det er utgangspunktet for prosjektet «Et slag av gangen». Episoden handler om frivillighet, engasjement og møtet med mennesker i sårbare livssituasjoner."
   }
 ]
